@@ -1,0 +1,85 @@
+# --- OS / system ---
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+$RECYCLE.BIN/
+*.lnk
+
+# --- Editors / IDEs ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.history/
+.project
+.settings/
+*.sublime-workspace
+*.sublime-project
+
+# --- Logs / temp ---
+*.log
+*.tmp
+*.bak
+*.cache
+*.pid
+*.seed
+*.tgz
+tmp/
+temp/
+
+# --- Personal / local-only ---
+.env
+.env.*
+*.local
+.local/
+.secrets/
+secrets.*
+credentials.*
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+
+# --- Claude Code / AI agent local state ---
+.claude/
+.claude-cache/
+.aider*
+.cursor/
+.continue/
+
+# --- Node (in case anyone adds it later) ---
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# --- Python (in case anyone adds it later) ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# --- Build artifacts (none today, future-proofing) ---
+dist/
+build/
+out/
+.next/
+.parcel-cache/
+coverage/
+
+# --- Project-local notes / scratch ---
+SCRATCH.md
+NOTES.local.md
+TODO.local.md
+planning.md
+PLANNING.md
+tasks/
