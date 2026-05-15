@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Sales Hub — AI-Readiness for Corporate Publishing Sales</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a href="./index.html" class="brand">
+      <span class="brand-mark">S</span>
+      <span>Sales Hub</span>
+      <span class="brand-tag">AI-READY · v1</span>
+    </a>
+
+    <div class="filters">
+      <div class="filter-group">
+        <span class="filter-label">Role</span>
+        <select id="filter-role" class="filter-select">
+          <option value="">All roles</option>
+          <option value="SDR">SDR</option>
+          <option value="AE">AE</option>
+          <option value="AM">AM</option>
+          <option value="CSM">CSM</option>
+        </select>
+      </div>
+      <div class="filter-group">
+        <span class="filter-label">Vertical</span>
+        <select id="filter-vertical" class="filter-select">
+          <option value="">All verticals</option>
+          <option value="Pharma">Pharma</option>
+          <option value="Legal">Legal</option>
+          <option value="Tax">Tax</option>
+          <option value="Health">Health</option>
+          <option value="Finance">Finance</option>
+          <option value="IP">IP</option>
+        </select>
+      </div>
+      <input id="filter-search" type="search" class="search-input" placeholder="Search tiles, prompts, KPIs…" />
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-eyebrow">Corporate segment · 2026 playbook</div>
+  <h1>The sales floor that <span class="accent">out-thinks AI</span>, not the one it replaces.</h1>
+  <p class="hero-sub">
+    Sixteen tiles. Six deep playbooks. One operating system for reps selling into Pharma, Legal, Tax, Health,
+    Finance and IP — while Harvey, Hebbia, Causaly and ChatGPT reshape every buyer's expectations.
+  </p>
+  <div class="hero-stats">
+    <div class="stat"><span class="stat-num">6</span> deep playbooks live</div>
+    <div class="stat"><span class="stat-num">42</span> prompts in library</div>
+    <div class="stat"><span class="stat-num">28</span> KPIs tracked</div>
+    <div class="stat"><span class="stat-num">10</span> tiles in production</div>
+  </div>
+</section>
+
+<section class="grid-section">
+  <div class="zone-legend">
+    <div class="zone-pill"><span class="zone-dot" style="background:#4F9BFF"></span>Zone 1 · Deal Execution</div>
+    <div class="zone-pill"><span class="zone-dot" style="background:#3DDC97"></span>Zone 2 · Revenue Intelligence</div>
+    <div class="zone-pill"><span class="zone-dot" style="background:#FF9F45"></span>Zone 3 · AI Fluency</div>
+    <div class="zone-pill"><span class="zone-dot" style="background:#B388FF"></span>Zone 4 · Enterprise Navigation</div>
+  </div>
+
+  <div id="tile-grid" class="tile-grid"><!-- populated by JS --></div>
+
+  <div id="empty-state" class="hidden" style="text-align:center; padding:60px 20px; color:var(--text-dim); font-family:var(--font-mono); font-size:13px;">
+    No tiles match these filters. <a href="#" id="reset-filters">Reset</a>
+  </div>
+</section>
+
+<footer class="footer">
+  Sales Hub · Corporate Publishing · Built for reps, by reps · v1 · 2026
+</footer>
+
+<script src="./js/tiles-data.js"></script>
+<script src="./js/main.js"></script>
+</body>
+</html>
