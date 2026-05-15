@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Objection Handling · Sales Hub</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/styles.css" />
+<style>:root { --zone-color: #4F9BFF; }</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a href="../index.html" class="brand"><span class="brand-mark">S</span><span>Sales Hub</span><span class="brand-tag">AI-READY · v1</span></a>
+    <div class="filters"><a href="../index.html" class="btn" style="padding:7px 14px; font-size:11px;">← All tiles</a></div>
+  </div>
+</header>
+
+<main class="page-wrap">
+  <nav class="side-nav">
+    <div class="side-nav-label">On this page</div>
+    <ul>
+      <li><a href="#playbook">01 · Playbook</a></li>
+      <li><a href="#prompts">02 · Prompt Library</a></li>
+      <li><a href="#talk-tracks">03 · Talk Tracks</a></li>
+      <li><a href="#tools">04 · Tools & Links</a></li>
+      <li><a href="#kpis">05 · KPIs</a></li>
+      <li><a href="#clips">06 · Coaching Clips</a></li>
+    </ul>
+  </nav>
+
+  <article>
+    <header class="page-header">
+      <div class="crumbs"><a href="../index.html">Sales Hub</a> / Zone 1 · Deal Execution / <span style="color:var(--zone-color)">Objection Handling</span></div>
+      <h1 class="page-title">Objection Handling</h1>
+      <p class="page-promise">Disarm "why pay when ChatGPT is free?" with proof, not pleas. A response library for the seven objections every corporate publishing rep will hear this year.</p>
+      <div class="page-tags">
+        <span class="tag tag-accent">For: SDR · AE · AM</span>
+        <span class="tag">Verticals: all corporate</span>
+        <span class="tag">Updated: 2026-05-13</span>
+      </div>
+    </header>
+
+    <section class="module" id="playbook">
+      <div class="module-head"><span class="module-num">01</span><h2>Playbook — the 4-step response framework</h2></div>
+      <p>Don't argue. Don't defend. Don't list features. Every objection in this category — and there are seven — gets the same four-step treatment: <strong>Validate · Reframe · Prove · Invite</strong>. Master the framework once; apply it under pressure forever.</p>
+
+      <div class="steps">
+        <div class="step"><div class="step-num">01</div><div>
+          <div class="step-title">Validate — without flinching</div>
+          <div class="step-body">"That's a fair question — half my customers asked the same thing this quarter." Defensive reps lose the room in the first 5 seconds. Confident validation buys you the next 60.</div>
+        </div></div>
+        <div class="step"><div class="step-num">02</div><div>
+          <div class="step-title">Reframe — change the comparison axis</div>
+          <div class="step-body">The buyer is comparing on "free vs. paid." You reframe to "grounded vs. ungrounded," "auditable vs. unauditable," "current vs. cutoff-date." The objection only survives in the buyer's original frame — break the frame.</div>
+        </div></div>
+        <div class="step"><div class="step-num">03</div><div>
+          <div class="step-title">Prove — one specific story</div>
+          <div class="step-body">Always one concrete customer example. "Last quarter, a [similar buyer] at [similar company] used ChatGPT for [the task] and caught [a specific error] only because [a specific feature]." Generic claims die in procurement.</div>
+        </div></div>
+        <div class="step"><div class="step-num">04</div><div>
+          <div class="step-title">Invite — give them a test, not a pitch</div>
+          <div class="step-body">"Want to run the same prompt through both this week? I'll send you the workflow." Buyers trust experiments they ran themselves a thousand times more than your deck.</div>
+        </div></div>
+      </div>
+    </section>
+
+    <section class="module" id="prompts">
+      <div class="module-head"><span class="module-num">02</span><h2>Prompt Library — generate proof points before the call</h2></div>
+
+      <div class="prompt-card">
+        <div class="prompt-card-head"><div><div class="prompt-title">"Why pay" rebuttal generator</div><div class="prompt-use">Run before any call where AI is mentioned · ~2 min</div></div><button class="prompt-copy">Copy</button></div>
+        <div class="prompt-body">Buyer: [NAME, TITLE]
+Industry: [PHARMA / LEGAL / TAX / HEALTH / FINANCE / IP]
+Objection (verbatim): "[PASTE THEIR ACTUAL WORDS]"
+
+Generate a 4-part response in our Validate · Reframe · Prove · Invite framework:
+
+  1. VALIDATE in one sentence — confident, not defensive
+  2. REFRAME the axis of comparison from "free vs. paid" to one of:
+       - Grounded vs. hallucinated
+       - Current vs. cutoff
+       - Auditable vs. opaque
+       - Jurisdiction-specific vs. generic
+       - Liability-covered vs. uninsurable
+       Pick the strongest for THIS industry
+  3. PROVE with one specific story (you can be plausibly inventing if needed — keep it falsifiable)
+  4. INVITE them to a 5-minute test they can run themselves
+
+Total response: under 90 seconds spoken. No jargon.</div>
+      </div>
+
+      <div class="prompt-card">
+        <div class="prompt-card-head"><div><div class="prompt-title">LLM failure-mode finder</div><div class="prompt-use">Build proof for the specific use case · ~3 min</div></div><button class="prompt-copy">Copy</button></div>
+        <div class="prompt-body">Use case the buyer wants to solve with ChatGPT: [DESCRIBE]
+Industry: [INDUSTRY]
+Buyer's current process: [DESCRIBE]
+
+Identify the FIVE failure modes a vanilla LLM will hit on this use case in this industry:
+  - Training cutoff (what current data is the LLM missing?)
+  - Hallucination surface (where does the LLM tend to invent citations / regulations / rates?)
+  - Jurisdiction blindness (where is local vs. global guidance different?)
+  - Audit trail gap (what does compliance need that the LLM cannot produce?)
+  - Liability shift (who is liable when the LLM is wrong?)
+
+Rank by severity for THIS buyer. Give one concrete example for the top three.</div>
+      </div>
+
+      <div class="prompt-card">
+        <div class="prompt-card-head"><div><div class="prompt-title">Procurement-armor builder</div><div class="prompt-use">When the buyer's procurement is the obstacle · ~3 min</div></div><button class="prompt-copy">Copy</button></div>
+        <div class="prompt-body">My internal champion is fighting procurement on renewal. Procurement wants to either:
+  (a) cut 30% of the spend, or
+  (b) replace us with ChatGPT / [SPECIFIC RIVAL].
+
+The champion needs ammunition for their internal meeting.
+
+Build a 1-page business case the champion can paste into their procurement meeting:
+  - 3 specific risks of replacement (with one example each)
+  - 2 quantified outcomes our product delivered last 12 months at this account: [PASTE METRICS]
+  - 1 reframed cost: total cost of replacement (re-training, error rate, hidden compliance hits) vs. our renewal cost
+  - 1 sentence the champion can use verbatim: "If we cut this and X happens, [named bad outcome]."
+
+Tone: written by the champion to procurement, not by us to the champion.</div>
+      </div>
+    </section>
+
+    <section class="module" id="talk-tracks">
+      <div class="module-head"><span class="module-num">03</span><h2>Talk Tracks — the seven objections, word-for-word</h2></div>
+
+      <div class="talk-track">
+        <div class="scenario">Objection 1 · "We can just use ChatGPT for this."</div>
+        <div class="line">Fair — and half my customers asked the same thing this year. The interesting question isn't "free vs. paid." It's "would you let an LLM file your [submission / motion / return / disclosure] without a human verifying every citation?" Most teams discover the verification time costs more than our product. Want to run the same prompt through both this week?</div>
+      </div>
+
+      <div class="talk-track">
+        <div class="scenario">Objection 2 · "It's too expensive."</div>
+        <div class="line">It's a real number, I won't pretend otherwise. Can I ask what you're comparing it to? Because the cost of one missed [regulatory change / case law update / rate change] is usually 20× the line item. I'd rather walk you through the math than negotiate the price first.</div>
+      </div>
+
+      <div class="talk-track">
+        <div class="scenario">Objection 3 · "We need to think about it."</div>
+        <div class="line">Of course — that's the right instinct on a decision this size. Help me understand what specifically you'd want to think through, so the next time we talk I show up with the right answer, not the wrong follow-up.</div>
+      </div>
+
+      <div class="talk-track">
+        <div class="scenario">Objection 4 · "Your competitor is cheaper."</div>
+        <div class="line">They are. And I'd respect any team for testing both. The one thing I'd ask before you decide: do an A/B on the [10 hardest queries] your team ran last quarter. Same query in both systems. The price difference makes sense once you see the output gap — or it doesn't, in which case I'd be the one telling you to go with them.</div>
+      </div>
+
+      <div class="talk-track">
+        <div class="scenario">Objection 5 · "We're building this internally."</div>
+        <div class="line">Smart move — and I'd bet on your team to ship a v1. The pattern I see is teams ship the build, then realize they're now in the data-curation business forever. We're 200 people doing that 24/7. Want me to share what the v2 problems look like — so your roadmap accounts for them?</div>
+      </div>
+
+      <div class="talk-track">
+        <div class="scenario">Objection 6 · "Procurement is pushing back."</div>
+        <div class="line">Procurement is doing their job. What would help your champion get to a yes — a one-page risk-of-replacement memo, a referenceable peer at [comparable company], or a usage-based pricing model that flexes with actual consumption? I have all three ready.</div>
+      </div>
+
+      <div class="talk-track">
+        <div class="scenario">Objection 7 · "We're not seeing the ROI."</div>
+        <div class="line">That's the worst possible thing for me to hear and the most important thing for you to say — thank you. Two paths: I can show you accounts that looked exactly like yours 6 months ago and what they changed, OR we can pause and rebuild the success plan from scratch. Either is fine, I just don't want to spend the next 6 months in the same place.</div>
+      </div>
+    </section>
+
+    <section class="module" id="tools">
+      <div class="module-head"><span class="module-num">04</span><h2>Tools & Links</h2></div>
+      <div class="tool-grid">
+        <div class="tool-card"><span class="kind">Battlecard</span><span class="name">Sales Hub · "Free LLM" rebuttal card</span><span class="desc">The 4-step framework printed on one page. Tape to monitor.</span></div>
+        <div class="tool-card"><span class="kind">Customer evidence</span><span class="name">Internal #wins-and-losses</span><span class="desc">Searchable archive of customer-spoken proof points by vertical.</span></div>
+        <div class="tool-card"><span class="kind">Hallucination demos</span><span class="name">Public failure-mode library</span><span class="desc">Curated examples of LLM mistakes by industry. Show, don't tell.</span></div>
+        <div class="tool-card"><span class="kind">Competitive</span><span class="name">Crayon battlecards</span><span class="desc">Harvey, Hebbia, Causaly, Spellbook — current pricing, weaknesses, wins.</span></div>
+        <div class="tool-card"><span class="kind">Procurement memo</span><span class="name">Risk-of-Replacement 1-pager</span><span class="desc">Template the champion can paste verbatim into their procurement meeting.</span></div>
+        <div class="tool-card"><span class="kind">A/B test kit</span><span class="name">Side-by-side prompt sheet</span><span class="desc">10 hardest queries per vertical. Buyer runs both, sees the gap.</span></div>
+      </div>
+    </section>
+
+    <section class="module" id="kpis">
+      <div class="module-head"><span class="module-num">05</span><h2>KPIs</h2></div>
+      <div class="kpi-grid">
+        <div class="kpi-card"><div class="kpi-name">Save rate</div><div class="kpi-value">≥ 60%</div><div class="kpi-desc">Of "we'll use ChatGPT" objections that convert to a next step within 14 days.</div></div>
+        <div class="kpi-card"><div class="kpi-name">Procurement-defeated rate</div><div class="kpi-value">≥ 70%</div><div class="kpi-desc">Of renewals where procurement asked for ≥ 20% cut that close at ≤ 10% discount.</div></div>
+        <div class="kpi-card"><div class="kpi-name">Objection log rate</div><div class="kpi-value">100%</div><div class="kpi-desc">Every objection logged verbatim in CRM. Compounds into our talk-track library.</div></div>
+        <div class="kpi-card"><div class="kpi-name">A/B test request rate</div><div class="kpi-value">≥ 40%</div><div class="kpi-desc">Of "free LLM" conversations that result in buyer agreeing to a side-by-side test.</div></div>
+        <div class="kpi-card"><div class="kpi-name">Reference-call hit rate</div><div class="kpi-value">≥ 80%</div><div class="kpi-desc">Of reference calls offered that get accepted within 7 days.</div></div>
+        <div class="kpi-card"><div class="kpi-name">Discount creep</div><div class="kpi-value">&lt; 8%</div><div class="kpi-desc">Avg discount on competitive renewals. >15% triggers a deal review.</div></div>
+      </div>
+    </section>
+
+    <section class="module" id="clips">
+      <div class="module-head"><span class="module-num">06</span><h2>Coaching Clips</h2></div>
+      <div class="clip-card"><div class="clip-thumb">▶</div><div class="clip-info"><div class="clip-title">The "free LLM" objection — 3 reps, 3 styles, 3 saves</div><div class="clip-meta">All verticals · 11:04 · 2026-04-30</div></div><span class="clip-badge">Placeholder</span></div>
+      <div class="clip-card"><div class="clip-thumb">▶</div><div class="clip-info"><div class="clip-title">Procurement defeated — anatomy of a renewal save</div><div class="clip-meta">Legal · Jen W. · 14:18 · 2026-04-12</div></div><span class="clip-badge">Placeholder</span></div>
+      <div class="clip-card"><div class="clip-thumb">▶</div><div class="clip-info"><div class="clip-title">"We're building it internally" — when to fight, when to fold</div><div class="clip-meta">Pharma · Aleks B. · 8:33 · 2026-03-28</div></div><span class="clip-badge">Placeholder</span></div>
+    </section>
+
+  </article>
+</main>
+
+<footer class="footer">Sales Hub · Corporate Publishing · Built for reps, by reps · v1 · 2026</footer>
+<script src="../js/main.js"></script>
+</body>
+</html>

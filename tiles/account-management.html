@@ -1,0 +1,430 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Account Management · Sales Hub</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/styles.css" />
+<style>:root { --zone-color: #4F9BFF; }</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a href="../index.html" class="brand">
+      <span class="brand-mark">S</span>
+      <span>Sales Hub</span>
+      <span class="brand-tag">AI-READY · v1</span>
+    </a>
+    <div class="filters">
+      <a href="../index.html" class="btn" style="padding:7px 14px; font-size:11px;">← All tiles</a>
+    </div>
+  </div>
+</header>
+
+<main class="page-wrap">
+
+  <nav class="side-nav">
+    <div class="side-nav-label">On this page</div>
+    <ul>
+      <li><a href="#playbook">01 · Playbook</a></li>
+      <li><a href="#prompts">02 · Prompt Library</a></li>
+      <li><a href="#talk-tracks">03 · Talk Tracks</a></li>
+      <li><a href="#tools">04 · Tools & Links</a></li>
+      <li><a href="#kpis">05 · KPIs</a></li>
+      <li><a href="#clips">06 · Coaching Clips</a></li>
+    </ul>
+  </nav>
+
+  <article>
+    <header class="page-header">
+      <div class="crumbs"><a href="../index.html">Sales Hub</a> / Zone 1 · Deal Execution / <span style="color:var(--zone-color)">Account Management</span></div>
+      <h1 class="page-title">Account Management</h1>
+      <p class="page-promise">Grow accounts without losing them to AI-native upstarts. A 90-day operating cadence built for AMs and CSMs whose biggest renewals are now being courted by Harvey, Hebbia and Causaly.</p>
+      <div class="page-tags">
+        <span class="tag tag-accent">For: AM · CSM · AE</span>
+        <span class="tag">Verticals: Pharma · Legal · Tax · Health · Finance · IP</span>
+        <span class="tag">Updated: 2026-05-12</span>
+      </div>
+    </header>
+
+    <!-- 01 PLAYBOOK -->
+    <section class="module" id="playbook">
+      <div class="module-head">
+        <span class="module-num">01</span>
+        <h2>Playbook — the 90-day account operating cadence</h2>
+      </div>
+      <p>Most accounts churn quietly, not loudly. By the time the renewal call is on the calendar, the buyer has already met with two AI-native vendors and built a business case to redirect 30% of the spend. This cadence makes you the one who sees it coming — and steers it.</p>
+
+      <div class="steps">
+        <div class="step">
+          <div class="step-num">01</div>
+          <div>
+            <div class="step-title">Day 0 — Build the live account map</div>
+            <div class="step-body">Pull org chart from LinkedIn Sales Navigator + the customer's investor deck. Tag every named buyer with: role · last contact · expansion lever · AI-exposure (do they personally use ChatGPT for the task you sell into?). Minimum 8 named contacts per 6-figure account.</div>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">02</div>
+          <div>
+            <div class="step-title">Day 7 — Usage telemetry deep-dive</div>
+            <div class="step-body">Run the account's product-usage report. Flag any seat below 1 login/week as at-risk. Cross-reference with the buyer org chart: dormant seats often belong to teams already piloting an AI-native rival.</div>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">03</div>
+          <div>
+            <div class="step-title">Day 14 — Value-realization recap</div>
+            <div class="step-body">Send a 1-page "what you got" recap to the economic buyer. Three metrics only: hours saved, decisions accelerated, compliance hits avoided. Numbers, not adjectives. This is the artifact procurement will paste into the renewal business case.</div>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">04</div>
+          <div>
+            <div class="step-title">Day 30 — Expansion-trigger scan</div>
+            <div class="step-body">Run AI on the account's last 90 days of public signal: 10-Q, earnings call, hiring posts, M&A news. Score for three expansion triggers — new region, new function, new regulatory pressure. Each scored trigger is a named outreach within 5 business days.</div>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">05</div>
+          <div>
+            <div class="step-title">Day 60 — Champion bench check</div>
+            <div class="step-body">Confirm two active champions, in two different functions, both reachable in 24h. Single-champion accounts are mortality risks — if your one champion leaves, the renewal goes to RFP and you lose 40% of TCV.</div>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">06</div>
+          <div>
+            <div class="step-title">Day 90 — QBR with a renewal narrative</div>
+            <div class="step-body">QBR is not a usage review — it's a re-sell. Open with the customer's strategic priority (from their 10-Q). Tie one product capability to each priority. End with two named expansion plays the customer asked for. No "thank you for your business" slides.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 PROMPTS -->
+    <section class="module" id="prompts">
+      <div class="module-head">
+        <span class="module-num">02</span>
+        <h2>Prompt Library — what to feed Claude / ChatGPT before each touchpoint</h2>
+      </div>
+      <p>These are battle-tested prompts our top AMs use weekly. Paste, fill the <code>[brackets]</code>, run. None of them require a paid model — Claude.ai free tier or ChatGPT free both work.</p>
+
+      <div class="prompt-card">
+        <div class="prompt-card-head">
+          <div>
+            <div class="prompt-title">Expansion-trigger scan</div>
+            <div class="prompt-use">Run weekly per top-20 account · ~3 min</div>
+          </div>
+          <button class="prompt-copy">Copy</button>
+        </div>
+        <div class="prompt-body">You are a senior account manager at a corporate publisher.
+
+Account: [COMPANY NAME]
+Current product: [PRODUCT — e.g., regulatory intelligence platform]
+Current spend: $[ACV]
+Stakeholders we sell to today: [LIST FUNCTIONS]
+
+Read the company's last earnings call transcript, recent 10-Q / 10-K, and the last 90 days of press releases. Identify the THREE strongest signals that this account will need MORE of what we sell in the next 6 months. For each signal:
+  - 1 sentence describing the signal
+  - The named executive most likely to feel the pressure
+  - The exact expansion play (new seats, new module, new region)
+  - A 2-sentence outreach hook in their language, not ours
+
+Be brutally specific. No generic "digital transformation" language.</div>
+      </div>
+
+      <div class="prompt-card">
+        <div class="prompt-card-head">
+          <div>
+            <div class="prompt-title">QBR narrative builder</div>
+            <div class="prompt-use">Run 5 days before every QBR · ~5 min</div>
+          </div>
+          <button class="prompt-copy">Copy</button>
+        </div>
+        <div class="prompt-body">You're prepping a QBR for [ACCOUNT].
+
+Strategic priorities from their latest earnings call: [PASTE 3-5 BULLETS]
+Our product-usage metrics last quarter: [PASTE METRICS]
+Their original purchase justification (1 year ago): [PASTE]
+
+Produce a 6-slide QBR narrative that:
+  1. Opens with THEIR top strategic priority — not ours
+  2. Maps our top 3 capabilities each to one of their priorities
+  3. Shows quantified outcomes (hours saved, decisions accelerated, compliance hits avoided) — numbers only, no adjectives
+  4. Surfaces 2 expansion plays they asked for (not we are pitching)
+  5. Closes with a 12-month roadmap tied to their stated next-quarter goals
+  6. Drops one risk flag they should know about (regulatory change, peer-competitor move)
+
+Tone: peer-to-peer with a strategy consultant. Not vendor-to-buyer.</div>
+      </div>
+
+      <div class="prompt-card">
+        <div class="prompt-card-head">
+          <div>
+            <div class="prompt-title">Multi-threading audit</div>
+            <div class="prompt-use">Run monthly on every 6-figure account · ~2 min</div>
+          </div>
+          <button class="prompt-copy">Copy</button>
+        </div>
+        <div class="prompt-body">Here is the contact list for [ACCOUNT] with last-contact dates:
+
+[PASTE TABLE: name, title, function, last contact, last response]
+
+Score this account on multi-threading risk:
+  - How many functions are we engaged with? (Target: 3+)
+  - How many VP+ contacts have we touched in last 90 days? (Target: 2+)
+  - How many SINGLE-POINT-OF-FAILURE relationships do we have? (Target: 0)
+
+Output:
+  1. Risk score (RED / AMBER / GREEN) with one-line justification
+  2. The TWO highest-value contacts I should warm in the next 14 days, with a specific reason for each
+  3. The ONE contact I should de-prioritize because they are blocking access to better buyers</div>
+      </div>
+
+      <div class="prompt-card">
+        <div class="prompt-card-head">
+          <div>
+            <div class="prompt-title">"Why pay" rebuttal generator</div>
+            <div class="prompt-use">Run before any renewal where ChatGPT comes up · ~2 min</div>
+          </div>
+          <button class="prompt-copy">Copy</button>
+        </div>
+        <div class="prompt-body">Account: [COMPANY]
+Industry: [PHARMA / LEGAL / TAX / HEALTH / FINANCE / IP]
+Stated objection: "We can do this with ChatGPT for free."
+
+Write a 60-second verbal response that:
+  1. Validates the objection without flinching (no defensiveness)
+  2. Names ONE specific failure mode of an LLM on this industry's data — citation hallucination, training cutoff, missing regulator-specific updates, no audit trail, etc.
+  3. Gives a concrete example: "Last quarter we caught [SPECIFIC THING] that no LLM could surface because [SPECIFIC REASON]."
+  4. Reframes the spend: "It's not content vs. AI — it's grounded AI vs. ungrounded AI. We're the grounding layer."
+  5. Closes with a question that invites the buyer to test it.
+
+Industry-specific failure modes:
+  - Pharma: regulatory submissions, ICH guidelines, post-market surveillance
+  - Legal: jurisdiction-specific case law, retroactive opinions
+  - Tax: rate changes, treaty updates, multi-jurisdiction reconciliation
+  - Health: payer policy changes, clinical guideline updates
+  - Finance: regulator-specific disclosures, sanctions lists
+  - IP: filing deadlines, prior-art windows</div>
+      </div>
+
+      <div class="prompt-card">
+        <div class="prompt-card-head">
+          <div>
+            <div class="prompt-title">Renewal risk pre-mortem</div>
+            <div class="prompt-use">Run 120 days before any renewal · ~4 min</div>
+          </div>
+          <button class="prompt-copy">Copy</button>
+        </div>
+        <div class="prompt-body">Imagine it is renewal day for [ACCOUNT]. We have LOST the renewal. Work backwards.
+
+What are the FIVE most likely reasons we lost?
+
+For each, give me:
+  - The reason in one sentence
+  - The leading indicator I would have seen 60-90 days earlier
+  - The single action I could take THIS WEEK to neutralize it
+
+Be specific to this account based on:
+  - Their last-90-days usage: [PASTE]
+  - Recent stakeholder churn: [LIST]
+  - Competitive context: [WHO IS CIRCLING — Harvey, Hebbia, Causaly, internal AI build, etc.]
+  - Their 2025 strategic shifts: [PASTE]
+
+Rank reasons by probability. The top one is what I am working on tomorrow.</div>
+      </div>
+    </section>
+
+    <!-- 03 TALK TRACKS -->
+    <section class="module" id="talk-tracks">
+      <div class="module-head">
+        <span class="module-num">03</span>
+        <h2>Talk Tracks — the words that land</h2>
+      </div>
+
+      <div class="talk-track">
+        <div class="scenario">QBR · Opening line</div>
+        <div class="line">I went back through your last earnings call before this meeting — three things in your guidance stood out. Before I show you anything, can I check whether those are still the priorities for your team this quarter?</div>
+        <div class="note">Why it works: makes you a strategy partner in the first 20 seconds. Buyer self-discloses what to map our value to.</div>
+      </div>
+
+      <div class="talk-track">
+        <div class="scenario">Renewal call · Setting the frame</div>
+        <div class="line">Most of my customers are getting one of two questions from procurement this year — "can we just use ChatGPT?" or "can we cut 30%?" I want to give you the answer to both before they ask.</div>
+        <div class="note">Why it works: pre-empts the procurement script. Positions you as the buyer's ally against their own finance team, not as the vendor on the other side of the table.</div>
+      </div>
+
+      <div class="talk-track">
+        <div class="scenario">Expansion ask · Earned right</div>
+        <div class="line">Six months in, your team is using us for [specific use case] more than any other customer in your industry. The next move other customers like you have made is [expansion play]. Worth a 15-minute conversation with [name in adjacent function]?</div>
+        <div class="note">Why it works: anchors in usage truth, not aspiration. The "other customers like you" is the second-strongest social proof in B2B after a direct peer quote.</div>
+      </div>
+
+      <div class="talk-track">
+        <div class="scenario">When champion leaves</div>
+        <div class="line">I just saw [champion] is moving on — congrats to her. I'd love 15 minutes with you to make sure the work she set up keeps compounding. I'll come with a one-page summary of where we are, what's working, and the two decisions that need an owner in the next 30 days.</div>
+        <div class="note">Why it works: turns a churn event into a re-sell with the inheriting buyer. The one-page summary is the artifact that earns the meeting.</div>
+      </div>
+
+      <div class="talk-track">
+        <div class="scenario">When usage is dropping</div>
+        <div class="line">Your team's usage dropped about 18% over the last quarter — I'd rather raise it now than have it surprise either of us at renewal. Can we get to the root cause together? Three possibilities I want to rule out before I make assumptions.</div>
+        <div class="note">Why it works: leads with a number, not a feeling. Offers a structured diagnosis, not a panic. "I'd rather raise it now" earns trust.</div>
+      </div>
+    </section>
+
+    <!-- 04 TOOLS -->
+    <section class="module" id="tools">
+      <div class="module-head">
+        <span class="module-num">04</span>
+        <h2>Tools & Links — the stack our top AMs run</h2>
+      </div>
+      <div class="tool-grid">
+        <div class="tool-card">
+          <span class="kind">Account intelligence</span>
+          <span class="name">LinkedIn Sales Navigator</span>
+          <span class="desc">Live org charts, role changes, champion-leaving alerts. Set "Job change" trigger on every named buyer.</span>
+        </div>
+        <div class="tool-card">
+          <span class="kind">Signal mining</span>
+          <span class="name">Claude.ai (free tier)</span>
+          <span class="desc">Paste a 10-Q, get expansion triggers in 90 seconds. Free model handles this fine — no Pro required.</span>
+        </div>
+        <div class="tool-card">
+          <span class="kind">Org map</span>
+          <span class="name">Lucidchart account map template</span>
+          <span class="desc">Standardised stakeholder map. One per 6-figure account. Lives in the customer's CRM record.</span>
+        </div>
+        <div class="tool-card">
+          <span class="kind">Usage telemetry</span>
+          <span class="name">Gainsight / Pendo dashboard</span>
+          <span class="desc">Saved view: "AM cockpit — top-20 accounts." Pinned tab. Check Monday + Thursday.</span>
+        </div>
+        <div class="tool-card">
+          <span class="kind">QBR builder</span>
+          <span class="name">Sales Hub · QBR template</span>
+          <span class="desc">6-slide deck pre-aligned to the playbook structure. Strategy priority → capability → outcome.</span>
+        </div>
+        <div class="tool-card">
+          <span class="kind">Renewal forecasting</span>
+          <span class="name">Clari / Salesforce renewal cockpit</span>
+          <span class="desc">Color-coded risk view. Anything AMBER triggers the day-120 pre-mortem prompt.</span>
+        </div>
+        <div class="tool-card">
+          <span class="kind">Competitive intel</span>
+          <span class="name">Crayon / Klue battlecards</span>
+          <span class="desc">Live cards on Harvey, Hebbia, Causaly, Spellbook. Skim before any renewal call.</span>
+        </div>
+        <div class="tool-card">
+          <span class="kind">Internal</span>
+          <span class="name">#wins-and-losses Slack</span>
+          <span class="desc">Drop the customer's exact words after every win or loss. Compounds into our talk-track library.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 KPIs -->
+    <section class="module" id="kpis">
+      <div class="module-head">
+        <span class="module-num">05</span>
+        <h2>KPIs — what gets measured here</h2>
+      </div>
+      <div class="kpi-grid">
+        <div class="kpi-card">
+          <div class="kpi-name">Net Revenue Retention</div>
+          <div class="kpi-value">≥ 115%</div>
+          <div class="kpi-desc">Tier-1 benchmark for enterprise publishing. Below 100% triggers a quarterly review.</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-name">Gross Revenue Retention</div>
+          <div class="kpi-value">≥ 95%</div>
+          <div class="kpi-desc">Pure stickiness — strips out expansion. The honest churn number.</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-name">Multi-thread depth</div>
+          <div class="kpi-value">8+</div>
+          <div class="kpi-desc">Named contacts engaged in last 90 days per 6-figure account.</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-name">Expansion ARR / AM</div>
+          <div class="kpi-value">≥ 25%</div>
+          <div class="kpi-desc">Of an AM's total quota delivered via expansion, not renewal-at-flat.</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-name">QBR completion</div>
+          <div class="kpi-value">100%</div>
+          <div class="kpi-desc">Every account ≥ $100k ACV has a logged QBR every quarter, no exceptions.</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-name">Risk-flag lead time</div>
+          <div class="kpi-value">90 days</div>
+          <div class="kpi-desc">A renewal risk should be visible to the AM ≥ 90 days before renewal date.</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-name">Champion redundancy</div>
+          <div class="kpi-value">2+</div>
+          <div class="kpi-desc">Active champions per account. Single-champion = mortality risk.</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-name">Time-to-respond</div>
+          <div class="kpi-value">&lt; 4h</div>
+          <div class="kpi-desc">Median response time to top-20 account inbound during business hours.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 CLIPS -->
+    <section class="module" id="clips">
+      <div class="module-head">
+        <span class="module-num">06</span>
+        <h2>Coaching Clips — short videos from our top performers</h2>
+      </div>
+      <div class="clip-card">
+        <div class="clip-thumb">▶</div>
+        <div class="clip-info">
+          <div class="clip-title">How Maya runs a 6-slide QBR in 22 minutes</div>
+          <div class="clip-meta">Pharma · Maya R. · 6:14 · uploaded 2026-04-22</div>
+        </div>
+        <span class="clip-badge">Placeholder</span>
+      </div>
+      <div class="clip-card">
+        <div class="clip-thumb">▶</div>
+        <div class="clip-info">
+          <div class="clip-title">Saving an at-risk $1.4M Legal renewal in 60 days</div>
+          <div class="clip-meta">Legal · Tomas K. · 8:02 · uploaded 2026-04-08</div>
+        </div>
+        <span class="clip-badge">Placeholder</span>
+      </div>
+      <div class="clip-card">
+        <div class="clip-thumb">▶</div>
+        <div class="clip-info">
+          <div class="clip-title">The "champion leaving" call — verbatim teardown</div>
+          <div class="clip-meta">All verticals · Priya S. · 4:38 · uploaded 2026-03-30</div>
+        </div>
+        <span class="clip-badge">Placeholder</span>
+      </div>
+      <div class="clip-card">
+        <div class="clip-thumb">▶</div>
+        <div class="clip-info">
+          <div class="clip-title">Reading a 10-Q in 10 minutes for expansion triggers</div>
+          <div class="clip-meta">Cross-vertical · Daniel A. · 9:51 · uploaded 2026-03-15</div>
+        </div>
+        <span class="clip-badge">Placeholder</span>
+      </div>
+    </section>
+
+  </article>
+</main>
+
+<footer class="footer">
+  Sales Hub · Corporate Publishing · Built for reps, by reps · v1 · 2026
+</footer>
+
+<script src="../js/main.js"></script>
+</body>
+</html>

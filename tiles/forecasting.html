@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Forecasting · Sales Hub</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/styles.css" />
+<style>:root { --zone-color: #3DDC97; }</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a href="../index.html" class="brand"><span class="brand-mark">S</span><span>Sales Hub</span><span class="brand-tag">AI-READY · v1</span></a>
+    <div class="filters"><a href="../index.html" class="btn" style="padding:7px 14px; font-size:11px;">← All tiles</a></div>
+  </div>
+</header>
+
+<main class="page-wrap">
+  <nav class="side-nav">
+    <div class="side-nav-label">On this page</div>
+    <ul>
+      <li><a href="#playbook">01 · Playbook</a></li>
+      <li><a href="#prompts">02 · Prompt Library</a></li>
+      <li><a href="#talk-tracks">03 · Talk Tracks</a></li>
+      <li><a href="#tools">04 · Tools & Links</a></li>
+      <li><a href="#kpis">05 · KPIs</a></li>
+      <li><a href="#clips">06 · Coaching Clips</a></li>
+    </ul>
+  </nav>
+
+  <article>
+    <header class="page-header">
+      <div class="crumbs"><a href="../index.html">Sales Hub</a> / Zone 2 · Revenue Intelligence / <span style="color:var(--zone-color)">Forecasting</span></div>
+      <h1 class="page-title">Forecasting</h1>
+      <p class="page-promise">Submit a number you can defend. Cut commit slippage and shrink the gap between what you said and what closed.</p>
+      <div class="page-tags">
+        <span class="tag tag-accent">For: AE · AM</span>
+        <span class="tag">Verticals: all corporate</span>
+        <span class="tag">Updated: 2026-05-10</span>
+      </div>
+    </header>
+
+    <section class="module" id="playbook">
+      <div class="module-head"><span class="module-num">01</span><h2>Playbook — the weekly forecast hygiene loop</h2></div>
+      <p>Forecasting accuracy is a habit, not a talent. The best reps don't predict better — they inspect better. This is the weekly loop that produces commit numbers leadership can take to the board.</p>
+
+      <div class="steps">
+        <div class="step"><div class="step-num">01</div><div>
+          <div class="step-title">Monday 8am — Pipeline pull-through</div>
+          <div class="step-body">For every deal in Commit + Best Case: list the single next step, its date, and the named buyer who owns it. If you can't, the deal does not belong in Commit this week.</div>
+        </div></div>
+        <div class="step"><div class="step-num">02</div><div>
+          <div class="step-title">Tuesday — MEDDPICC scoring refresh</div>
+          <div class="step-body">Score each Commit deal on M.E.D.D.P.I.C.C. Any factor below 7/10 is a downgrade candidate. The Champion score is the single most predictive — be ruthless.</div>
+        </div></div>
+        <div class="step"><div class="step-num">03</div><div>
+          <div class="step-title">Wednesday — Slip risk scan</div>
+          <div class="step-body">Run the slip-risk prompt on every Commit deal. Three flags = downgrade automatically. Better to miss a forecast number by under-call than over-commit and miss the quarter.</div>
+        </div></div>
+        <div class="step"><div class="step-num">04</div><div>
+          <div class="step-title">Thursday — Forecast call</div>
+          <div class="step-body">Submit Commit and Best Case with a 1-line justification per deal. "It will close" is not a justification — name the artifact (signed paper, mutual close plan, paper-out date) that backs it.</div>
+        </div></div>
+        <div class="step"><div class="step-num">05</div><div>
+          <div class="step-title">Friday — Gap-to-target review</div>
+          <div class="step-body">If commit + 50% of Best Case is below target, escalate: name the deals you need to pull forward or the pipeline you'll re-source next week. Don't sleep on a gap.</div>
+        </div></div>
+        <div class="step"><div class="step-num">06</div><div>
+          <div class="step-title">Quarterly — Forecast post-mortem</div>
+          <div class="step-body">Forecast vs. actual per deal. Tag the failure mode: stakeholder turnover · procurement freeze · competitive loss · push to next Q. Patterns predict next quarter's slip.</div>
+        </div></div>
+      </div>
+    </section>
+
+    <section class="module" id="prompts">
+      <div class="module-head"><span class="module-num">02</span><h2>Prompt Library</h2></div>
+
+      <div class="prompt-card">
+        <div class="prompt-card-head"><div><div class="prompt-title">Deal slip-risk scorer</div><div class="prompt-use">Run weekly on every Commit deal · ~2 min</div></div><button class="prompt-copy">Copy</button></div>
+        <div class="prompt-body">Deal: [ACCOUNT] · ACV: $[X] · Stage: [STAGE] · Commit date: [DATE]
+Last 5 activities + outcomes: [PASTE]
+Named stakeholders + last contact: [PASTE]
+Open paper status: [DESCRIBE]
+Competitive context: [DESCRIBE]
+MEDDPICC scores (1-10): M:_ E:_ D:_ D:_ P:_ I:_ C:_ C:_
+
+Score this deal on slip risk: LOW / MEDIUM / HIGH.
+
+Output:
+  1. Top 3 slip signals you see
+  2. The single weakest MEDDPICC factor and why
+  3. The one action this week that moves the most risk
+  4. Honest recommendation: keep in Commit, downgrade to Best Case, or move out of quarter</div>
+      </div>
+
+      <div class="prompt-card">
+        <div class="prompt-card-head"><div><div class="prompt-title">Mutual close plan builder</div><div class="prompt-use">For every Commit deal &gt; $50k · ~3 min</div></div><button class="prompt-copy">Copy</button></div>
+        <div class="prompt-body">Build a mutual close plan I can send to the buyer.
+
+Deal: [ACCOUNT] · target close date: [DATE]
+Current state: [DESCRIBE]
+Decision criteria the buyer cares about: [LIST]
+Stakeholders on their side (named): [LIST]
+
+Output a Markdown table:
+| Date | Owner (us or them) | Action | Artifact |
+working BACKWARDS from the close date. The plan must include:
+  - Procurement / legal review windows
+  - Security review (if applicable)
+  - Internal approval steps on their side
+  - Our signatory + their signatory named
+  - Buffer for one slip
+End with a 2-sentence cover note I can send.</div>
+      </div>
+
+      <div class="prompt-card">
+        <div class="prompt-card-head"><div><div class="prompt-title">Forecast call narrative</div><div class="prompt-use">Before Thursday forecast call · ~3 min</div></div><button class="prompt-copy">Copy</button></div>
+        <div class="prompt-body">My commit number this week: $[X]
+My best case: $[Y]
+Quota for the quarter: $[Z]
+Commit deals list with status: [PASTE]
+
+Write the 5-minute narrative I'll deliver in the forecast meeting:
+  1. Headline number with one-line confidence statement
+  2. The top 3 deals that drive the commit, each with the artifact that makes me confident
+  3. The top 2 risks I'm watching
+  4. The gap-to-target if any, and the specific play to close it
+  5. The ask of leadership — exec sponsor for a deal, pricing approval, legal escalation, etc.
+
+Tone: senior, calm, specific. No padding.</div>
+      </div>
+    </section>
+
+    <section class="module" id="talk-tracks">
+      <div class="module-head"><span class="module-num">03</span><h2>Talk Tracks</h2></div>
+
+      <div class="talk-track">
+        <div class="scenario">Buyer dodges a close date</div>
+        <div class="line">I hear you on the timing. Help me understand — if you were trying to make sure this closes by [DATE], what would have to be true on your side by [DATE - 2 weeks]? Let's work back from that.</div>
+      </div>
+
+      <div class="talk-track">
+        <div class="scenario">Forecast call · Defending a Commit</div>
+        <div class="line">I'm committing this deal because we have a signed mutual close plan, procurement is in the loop since two weeks ago, and the buyer's CFO referenced this project on the last earnings call. The single risk I'm watching is the legal review window — I have a contingency if it slips.</div>
+      </div>
+
+      <div class="talk-track">
+        <div class="scenario">Downgrading a deal mid-quarter</div>
+        <div class="line">I want to flag now — this one is moving from Commit to Best Case. The reason is [specific factor], and the action I'm taking this week is [specific]. I'd rather over-call the risk now than over-commit and miss the quarter.</div>
+      </div>
+
+      <div class="talk-track">
+        <div class="scenario">Procurement asks for an extension</div>
+        <div class="line">Of course — and to keep things moving on our side, can we agree on a paper-out date today, even if the start date moves? That way we're not reopening this in 6 weeks when both teams have changed priorities.</div>
+      </div>
+    </section>
+
+    <section class="module" id="tools">
+      <div class="module-head"><span class="module-num">04</span><h2>Tools & Links</h2></div>
+      <div class="tool-grid">
+        <div class="tool-card"><span class="kind">Forecast cockpit</span><span class="name">Clari / Salesforce Forecast</span><span class="desc">Single source of truth. Weekly snapshot, no shadow spreadsheets.</span></div>
+        <div class="tool-card"><span class="kind">Deal scoring</span><span class="name">MEDDPICC scorecard</span><span class="desc">Standardised in CRM. No deal at Commit without a full score.</span></div>
+        <div class="tool-card"><span class="kind">Close plan</span><span class="name">Sales Hub · Mutual close plan template</span><span class="desc">Markdown table. Buyer's signature required on every &gt; $50k deal.</span></div>
+        <div class="tool-card"><span class="kind">Activity intel</span><span class="name">Gong / Chorus</span><span class="desc">Auto-tagged risk signals — "we'll think about it," "internal review," silence > 7 days.</span></div>
+        <div class="tool-card"><span class="kind">Pipeline analytics</span><span class="name">InsightSquared / Looker</span><span class="desc">Stage conversion + slip-rate dashboards by rep.</span></div>
+        <div class="tool-card"><span class="kind">Quote/contract</span><span class="name">DocuSign CLM / Ironclad</span><span class="desc">Auto-track paper status. "Sent" ≠ "signed" — measure the gap.</span></div>
+      </div>
+    </section>
+
+    <section class="module" id="kpis">
+      <div class="module-head"><span class="module-num">05</span><h2>KPIs</h2></div>
+      <div class="kpi-grid">
+        <div class="kpi-card"><div class="kpi-name">Forecast accuracy</div><div class="kpi-value">±5%</div><div class="kpi-desc">Commit-vs-actual at quarter close. >±10% triggers a coaching review.</div></div>
+        <div class="kpi-card"><div class="kpi-name">Commit slip rate</div><div class="kpi-value">&lt; 15%</div><div class="kpi-desc">% of Commit deals that move out of quarter.</div></div>
+        <div class="kpi-card"><div class="kpi-name">Pipeline coverage</div><div class="kpi-value">3.5×</div><div class="kpi-desc">Of remaining quota. Below 3× = pipeline emergency, escalate.</div></div>
+        <div class="kpi-card"><div class="kpi-name">MCP attach rate</div><div class="kpi-value">≥ 90%</div><div class="kpi-desc">Commit deals &gt; $50k with a signed mutual close plan.</div></div>
+        <div class="kpi-card"><div class="kpi-name">Stage 4→close conv.</div><div class="kpi-value">≥ 55%</div><div class="kpi-desc">Late-stage conversion. Below 40% = deal qualification problem.</div></div>
+        <div class="kpi-card"><div class="kpi-name">Days from Commit to close</div><div class="kpi-value">&lt; 21</div><div class="kpi-desc">Median. Anything longer is wishful thinking.</div></div>
+      </div>
+    </section>
+
+    <section class="module" id="clips">
+      <div class="module-head"><span class="module-num">06</span><h2>Coaching Clips</h2></div>
+      <div class="clip-card"><div class="clip-thumb">▶</div><div class="clip-info"><div class="clip-title">Forecast call masterclass — how to defend a Commit</div><div class="clip-meta">VP Sales · 12:30 · 2026-04-25</div></div><span class="clip-badge">Placeholder</span></div>
+      <div class="clip-card"><div class="clip-thumb">▶</div><div class="clip-info"><div class="clip-title">When to downgrade — anatomy of a smart deal-call</div><div class="clip-meta">AE coaching · 8:14 · 2026-04-10</div></div><span class="clip-badge">Placeholder</span></div>
+      <div class="clip-card"><div class="clip-thumb">▶</div><div class="clip-info"><div class="clip-title">Mutual close plans that buyers actually sign</div><div class="clip-meta">Cross-vertical · 6:48 · 2026-03-22</div></div><span class="clip-badge">Placeholder</span></div>
+    </section>
+
+  </article>
+</main>
+
+<footer class="footer">Sales Hub · Corporate Publishing · Built for reps, by reps · v1 · 2026</footer>
+<script src="../js/main.js"></script>
+</body>
+</html>

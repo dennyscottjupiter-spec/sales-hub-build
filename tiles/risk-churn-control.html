@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Risk & Churn Control · Sales Hub</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/styles.css" />
+<style>:root { --zone-color: #3DDC97; }</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a href="../index.html" class="brand"><span class="brand-mark">S</span><span>Sales Hub</span><span class="brand-tag">AI-READY · v1</span></a>
+    <div class="filters"><a href="../index.html" class="btn" style="padding:7px 14px; font-size:11px;">← All tiles</a></div>
+  </div>
+</header>
+
+<main class="page-wrap">
+  <nav class="side-nav">
+    <div class="side-nav-label">On this page</div>
+    <ul>
+      <li><a href="#playbook">01 · Playbook</a></li>
+      <li><a href="#prompts">02 · Prompt Library</a></li>
+      <li><a href="#talk-tracks">03 · Talk Tracks</a></li>
+      <li><a href="#tools">04 · Tools & Links</a></li>
+      <li><a href="#kpis">05 · KPIs</a></li>
+      <li><a href="#clips">06 · Coaching Clips</a></li>
+    </ul>
+  </nav>
+
+  <article>
+    <header class="page-header">
+      <div class="crumbs"><a href="../index.html">Sales Hub</a> / Zone 2 · Revenue Intelligence / <span style="color:var(--zone-color)">Risk & Churn Control</span></div>
+      <h1 class="page-title">Risk & Churn Control</h1>
+      <p class="page-promise">Spot at-risk renewals 90 days early. Save the 8-figure logos AI-natives are circling, before procurement gets the email.</p>
+      <div class="page-tags">
+        <span class="tag tag-accent">For: AM · CSM</span>
+        <span class="tag">Verticals: all corporate</span>
+        <span class="tag">Updated: 2026-05-11</span>
+      </div>
+    </header>
+
+    <section class="module" id="playbook">
+      <div class="module-head"><span class="module-num">01</span><h2>Playbook — the 7-signal early-warning system</h2></div>
+      <p>Churn is never a single event. It's seven small signals stacking quietly for 6 months while the AM is focused on quota. This is the watchlist that catches them at week 3, not month 5.</p>
+
+      <div class="steps">
+        <div class="step"><div class="step-num">01</div><div>
+          <div class="step-title">Signal 1 — Usage decline &gt; 15% QoQ</div>
+          <div class="step-body">The single most predictive signal. Anything &gt; 15% drop in core feature usage compared to prior quarter triggers an immediate health-check call within 7 days.</div>
+        </div></div>
+        <div class="step"><div class="step-num">02</div><div>
+          <div class="step-title">Signal 2 — Champion job change</div>
+          <div class="step-body">LinkedIn alert fires → assume risk RED until the inheriting buyer is met and re-onboarded. 41% of single-champion accounts churn within 12 months of the champion leaving.</div>
+        </div></div>
+        <div class="step"><div class="step-num">03</div><div>
+          <div class="step-title">Signal 3 — Support ticket pattern shift</div>
+          <div class="step-body">Sudden spike in "how do I export…" or "can I integrate with…" tickets is the buyer evaluating leaving. Engage proactively before they finish evaluating.</div>
+        </div></div>
+        <div class="step"><div class="step-num">04</div><div>
+          <div class="step-title">Signal 4 — Competitive hire</div>
+          <div class="step-body">Customer hires a "Head of AI" / "LLM Ops Lead." 60% of those hires bring an AI-native vendor preference into the next renewal cycle. Engage them in week 2.</div>
+        </div></div>
+        <div class="step"><div class="step-num">05</div><div>
+          <div class="step-title">Signal 5 — Exec silence &gt; 60 days</div>
+          <div class="step-body">No exec-to-exec touch in 60+ days = the relationship is one organisational reshuffle away from gone.</div>
+        </div></div>
+        <div class="step"><div class="step-num">06</div><div>
+          <div class="step-title">Signal 6 — Procurement re-tender RFI</div>
+          <div class="step-body">Public RFI or even a quiet ask for "current contract terms" = procurement is preparing a competitive process. Get ahead of it; never let it become a formal RFP.</div>
+        </div></div>
+        <div class="step"><div class="step-num">07</div><div>
+          <div class="step-title">Signal 7 — Stakeholder concentration &gt; 60%</div>
+          <div class="step-body">If one buyer accounts for &gt; 60% of touchpoints, your account is a single-point-of-failure. Diversify within 30 days.</div>
+        </div></div>
+      </div>
+
+      <h3>The save play — when ≥ 2 signals fire</h3>
+      <ul>
+        <li><strong>Day 0:</strong> Internal account review. Owner = AM, attendees = AE, exec sponsor, product.</li>
+        <li><strong>Day 3:</strong> Customer touch — not a "checking in" email. A 1-page diagnostic with three options.</li>
+        <li><strong>Day 14:</strong> On-site / remote working session with 3+ stakeholders. Rebuild the success plan.</li>
+        <li><strong>Day 30:</strong> Re-baseline. If health doesn't improve, escalate to exec-sponsor save play.</li>
+      </ul>
+    </section>
+
+    <section class="module" id="prompts">
+      <div class="module-head"><span class="module-num">02</span><h2>Prompt Library</h2></div>
+
+      <div class="prompt-card">
+        <div class="prompt-card-head"><div><div class="prompt-title">Account health diagnostic</div><div class="prompt-use">Run monthly on every &gt; $100k account · ~4 min</div></div><button class="prompt-copy">Copy</button></div>
+        <div class="prompt-body">Account: [NAME] · ACV: $[X] · Renewal date: [DATE]
+
+Inputs:
+  - Last 90d usage vs. prior 90d: [PASTE %]
+  - Active stakeholders + last contact: [PASTE TABLE]
+  - Support ticket pattern last 90d: [SUMMARY]
+  - Known org changes: [PASTE]
+  - Competitive signals (job posts, conference panels, public AI announcements): [PASTE]
+
+Score each of the 7 churn signals: GREEN / AMBER / RED.
+
+Then output:
+  1. Overall health: RED / AMBER / GREEN with 1-line justification
+  2. The TOP 2 signals to act on this week, with the named owner
+  3. The SAVE PLAY: which of the three save-play tiers (light touch / working session / exec save) is the right move
+  4. The named action for the AM, AE and exec sponsor in the next 14 days</div>
+      </div>
+
+      <div class="prompt-card">
+        <div class="prompt-card-head"><div><div class="prompt-title">Champion-departure recovery</div><div class="prompt-use">When LinkedIn fires the alert · ~3 min</div></div><button class="prompt-copy">Copy</button></div>
+        <div class="prompt-body">Champion [NAME] is leaving [ACCOUNT].
+
+Inputs:
+  - Their replacement (if known): [NAME, TITLE]
+  - Other active stakeholders: [LIST]
+  - The original purchase justification: [PASTE]
+  - Last 6 months of business outcomes we delivered: [PASTE]
+
+Produce:
+  1. A 1-page handover memo I'll send the inheriting buyer — written from the customer's perspective on what they got, why, and what's next
+  2. Three outreach options for the inheriting buyer (15-min listening call · 30-min strategic re-frame · joint exec dinner) — pick which to lead with
+  3. A "what to deprecate / what to double down on" list, so the inheriting buyer can put their own stamp on the partnership without unwinding it</div>
+      </div>
+
+      <div class="prompt-card">
+        <div class="prompt-card-head"><div><div class="prompt-title">Renewal pre-mortem (T-120 days)</div><div class="prompt-use">120 days before any &gt; $250k renewal · ~5 min</div></div><button class="prompt-copy">Copy</button></div>
+        <div class="prompt-body">It is renewal day for [ACCOUNT] — we have LOST. Work backwards.
+
+Account context: [ACV, vertical, key stakeholders, last 12 months business outcomes]
+Competitive context: [WHO IS CIRCLING — Harvey, Hebbia, Causaly, internal build, etc.]
+Procurement context: [LAST KNOWN STATE]
+
+Top 5 reasons we lost — ranked by probability.
+
+For each:
+  - The reason
+  - The leading indicator I would have seen 60-90 days earlier
+  - The single highest-leverage action to neutralize it THIS WEEK
+
+The top reason is what I am working on tomorrow.</div>
+      </div>
+    </section>
+
+    <section class="module" id="talk-tracks">
+      <div class="module-head"><span class="module-num">03</span><h2>Talk Tracks</h2></div>
+
+      <div class="talk-track">
+        <div class="scenario">Usage dropping — proactive call</div>
+        <div class="line">I'm calling because I'd rather raise this now than have it surprise both of us at renewal. Your team's usage on [feature] dropped about [%] last quarter. I have three hypotheses for why — can I share them and you tell me which is closest?</div>
+      </div>
+
+      <div class="talk-track">
+        <div class="scenario">Champion leaving — first email to inheriting buyer</div>
+        <div class="line">Congrats to [departing champion] on the move. I wanted to introduce myself before this fell off your plate. I'll send a one-page summary of where we are and what [departing champion] set up. The two decisions that need an owner in the next 30 days are at the top. Whenever you have 20 minutes, I'd love to hear how you'd put your own stamp on the work.</div>
+      </div>
+
+      <div class="talk-track">
+        <div class="scenario">Procurement quietly asks for "current contract terms"</div>
+        <div class="line">Happy to send those. So I can be most useful — are you running a routine market check, or is the team considering a change? Either is fine, I just want to bring the right people to the conversation.</div>
+        <div class="note">Why it works: names the move without accusing. Forces a tell, calmly.</div>
+      </div>
+
+      <div class="talk-track">
+        <div class="scenario">Exec-sponsor save email</div>
+        <div class="line">[Customer exec], the team flagged that we have not had the right cadence at our level over the past two quarters. That's on me. Before any renewal conversation, I'd like 30 minutes to hear directly where you think we have delivered, where we have not, and what you would change about how we work together. No deck.</div>
+      </div>
+    </section>
+
+    <section class="module" id="tools">
+      <div class="module-head"><span class="module-num">04</span><h2>Tools & Links</h2></div>
+      <div class="tool-grid">
+        <div class="tool-card"><span class="kind">Health scoring</span><span class="name">Gainsight / ChurnZero</span><span class="desc">Automated 7-signal scorecard. Daily AM cockpit view.</span></div>
+        <div class="tool-card"><span class="kind">Champion alerts</span><span class="name">LinkedIn Sales Nav + Crystal</span><span class="desc">Job-change alerts on every named champion. SMS notification on REDs.</span></div>
+        <div class="tool-card"><span class="kind">Usage telemetry</span><span class="name">Pendo / Mixpanel</span><span class="desc">Per-customer feature usage. Saved view: "Usage decline &gt; 15% QoQ."</span></div>
+        <div class="tool-card"><span class="kind">Support intel</span><span class="name">Zendesk / Intercom</span><span class="desc">Tag tickets by intent: "evaluating leaving" pattern alerts AM in real time.</span></div>
+        <div class="tool-card"><span class="kind">Save play</span><span class="name">Sales Hub · Save play templates</span><span class="desc">3 tiers — light, working session, exec save. Pre-written.</span></div>
+        <div class="tool-card"><span class="kind">Re-baselining</span><span class="name">Success plan rebuild template</span><span class="desc">Used in the day-14 session. Stakeholders sign at the bottom.</span></div>
+      </div>
+    </section>
+
+    <section class="module" id="kpis">
+      <div class="module-head"><span class="module-num">05</span><h2>KPIs</h2></div>
+      <div class="kpi-grid">
+        <div class="kpi-card"><div class="kpi-name">Gross retention</div><div class="kpi-value">≥ 95%</div><div class="kpi-desc">Tier-1 benchmark for enterprise publishing.</div></div>
+        <div class="kpi-card"><div class="kpi-name">At-risk lead time</div><div class="kpi-value">≥ 90 days</div><div class="kpi-desc">Median lead time from first risk flag to renewal date.</div></div>
+        <div class="kpi-card"><div class="kpi-name">Save rate</div><div class="kpi-value">≥ 65%</div><div class="kpi-desc">Of accounts flagged RED that retain at ≥ flat ACV.</div></div>
+        <div class="kpi-card"><div class="kpi-name">Champion-leave save</div><div class="kpi-value">≥ 70%</div><div class="kpi-desc">Of accounts where champion left, retained 12 months later.</div></div>
+        <div class="kpi-card"><div class="kpi-name">Health-check cadence</div><div class="kpi-value">Monthly</div><div class="kpi-desc">Every &gt; $100k account scored monthly, logged in CRM.</div></div>
+        <div class="kpi-card"><div class="kpi-name">Exec touch frequency</div><div class="kpi-value">≤ 60d</div><div class="kpi-desc">Max gap between exec-to-exec touches on top-20 accounts.</div></div>
+      </div>
+    </section>
+
+    <section class="module" id="clips">
+      <div class="module-head"><span class="module-num">06</span><h2>Coaching Clips</h2></div>
+      <div class="clip-card"><div class="clip-thumb">▶</div><div class="clip-info"><div class="clip-title">$1.8M Pharma save — full timeline teardown</div><div class="clip-meta">Pharma · 18:22 · 2026-04-29</div></div><span class="clip-badge">Placeholder</span></div>
+      <div class="clip-card"><div class="clip-thumb">▶</div><div class="clip-info"><div class="clip-title">Reading a "quiet" RFI — the procurement tell</div><div class="clip-meta">Cross-vertical · 7:40 · 2026-04-08</div></div><span class="clip-badge">Placeholder</span></div>
+      <div class="clip-card"><div class="clip-thumb">▶</div><div class="clip-info"><div class="clip-title">When to call the exec sponsor in — and when not to</div><div class="clip-meta">VP CS · 9:12 · 2026-03-19</div></div><span class="clip-badge">Placeholder</span></div>
+    </section>
+
+  </article>
+</main>
+
+<footer class="footer">Sales Hub · Corporate Publishing · Built for reps, by reps · v1 · 2026</footer>
+<script src="../js/main.js"></script>
+</body>
+</html>
