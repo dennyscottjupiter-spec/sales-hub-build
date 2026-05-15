@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Sales Hub — README</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0A1628;
+    --bg-elevated: #11203A;
+    --bg-card: #142745;
+    --border: #1F3458;
+    --border-strong: #2A4A7A;
+    --text: #E8EEF7;
+    --text-muted: #8FA2C2;
+    --text-dim: #5A7099;
+    --accent: #00E0FF;
+    --accent-dim: #0096B3;
+    --zone-1: #4F9BFF;
+    --zone-2: #3DDC97;
+    --zone-3: #FF9F45;
+    --zone-4: #B388FF;
+    --font-display: 'Space Grotesk', 'Inter', system-ui, sans-serif;
+    --font-body: 'Inter', system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, Menlo, monospace;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--font-body);
+    font-size: 15px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+    min-height: 100vh;
+    background-image:
+      radial-gradient(circle at 15% 10%, rgba(0, 224, 255, 0.05), transparent 40%),
+      radial-gradient(circle at 85% 80%, rgba(179, 136, 255, 0.05), transparent 40%);
+  }
+  .wrap {
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 64px 28px 96px;
+  }
+  .eyebrow {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    color: var(--accent);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    margin-bottom: 14px;
+  }
+  h1 {
+    font-family: var(--font-display);
+    font-size: 44px;
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    margin-bottom: 20px;
+  }
+  h1 .accent { color: var(--accent); }
+  h2 {
+    font-family: var(--font-display);
+    font-size: 26px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    margin: 48px 0 16px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--border);
+  }
+  h3 {
+    font-family: var(--font-display);
+    font-size: 18px;
+    font-weight: 600;
+    margin: 28px 0 10px;
+    color: var(--text);
+  }
+  .lede {
+    font-size: 18px;
+    color: var(--text-muted);
+    margin-bottom: 28px;
+    border-left: 3px solid var(--accent);
+    padding: 6px 0 6px 16px;
+  }
+  p, ul, ol { margin-bottom: 14px; color: var(--text-muted); }
+  ul, ol { padding-left: 22px; }
+  li { margin-bottom: 6px; }
+  strong { color: var(--text); font-weight: 600; }
+  em { color: var(--text); font-style: italic; }
+  a { color: var(--accent); text-decoration: none; border-bottom: 1px dashed var(--accent-dim); }
+  a:hover { border-bottom-style: solid; }
+  code {
+    font-family: var(--font-mono);
+    font-size: 0.88em;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    color: var(--accent);
+    padding: 1px 6px;
+    border-radius: 3px;
+  }
+  pre {
+    font-family: var(--font-mono);
+    font-size: 13px;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--accent);
+    padding: 16px 18px;
+    border-radius: 4px;
+    overflow-x: auto;
+    margin: 14px 0 22px;
+    color: var(--text);
+    line-height: 1.55;
+  }
+  pre code {
+    background: transparent;
+    border: none;
+    padding: 0;
+    color: inherit;
+    font-size: inherit;
+  }
+  blockquote {
+    border-left: 3px solid var(--zone-3);
+    background: rgba(255, 159, 69, 0.06);
+    padding: 14px 18px;
+    margin: 18px 0;
+    color: var(--text);
+    font-style: italic;
+  }
+  hr {
+    border: none;
+    border-top: 1px solid var(--border);
+    margin: 36px 0;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 18px 0 26px;
+    font-size: 14px;
+  }
+  th, td {
+    text-align: left;
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--text-dim);
+    border-bottom: 1px solid var(--border-strong);
+  }
+  td { color: var(--text-muted); }
+  tr:hover td { background: var(--bg-elevated); color: var(--text); }
+  .badges { margin: 18px 0 28px; display: flex; gap: 8px; flex-wrap: wrap; }
+  .badge {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    padding: 5px 10px;
+    border-radius: 3px;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    color: var(--text);
+    letter-spacing: 0.04em;
+  }
+  .badge.cyan   { border-color: var(--accent);  color: var(--accent); }
+  .badge.blue   { border-color: var(--zone-1);  color: var(--zone-1); }
+  .badge.green  { border-color: var(--zone-2);  color: var(--zone-2); }
+  .badge.orange { border-color: var(--zone-3);  color: var(--zone-3); }
+  .badge.purple { border-color: var(--zone-4);  color: var(--zone-4); }
+  .footer {
+    margin-top: 64px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border);
+    font-family: var(--font-mono);
+    font-size: 12px;
+    color: var(--text-dim);
+    text-align: center;
+  }
+  .back {
+    display: inline-block;
+    margin-bottom: 24px;
+    font-family: var(--font-mono);
+    font-size: 12px;
+    color: var(--text-dim);
+    border-bottom: none;
+  }
+  .back:hover { color: var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <a class="back" href="./index.html">← back to Sales Hub</a>
+
+  <div class="eyebrow">README · v1 · 2026</div>
+  <h1>Sales Hub — AI-Readiness for <span class="accent">Corporate Publishing Sales</span></h1>
+
+  <blockquote>
+    The sales floor that <strong>out-thinks AI</strong> — not the one it replaces.
+  </blockquote>
+
+  <p>A static, zero-dependency web app: 16 sales tiles organized into 4 strategic zones, built for reps selling into <strong>Pharma, Legal, Tax, Health, Finance, and IP</strong> while Harvey, Hebbia, Causaly, and ChatGPT reshape every buyer's expectations.</p>
+
+  <div class="badges">
+    <span class="badge cyan">status · v1</span>
+    <span class="badge blue">stack · vanilla HTML/CSS/JS</span>
+    <span class="badge green">build · none required</span>
+  </div>
+
+  <h2>TL;DR</h2>
+  <ul>
+    <li>📦 <strong>What it is</strong> — a static catalog of sales playbooks, served as plain HTML.</li>
+    <li>🛠️ <strong>Stack</strong> — vanilla HTML + CSS + JS. No framework. No bundler. No <code>npm install</code>.</li>
+    <li>🚀 <strong>Run it</strong> — double-click <code>index.html</code>, or <code>python3 -m http.server 8080</code>.</li>
+    <li>🧩 <strong>Extend it</strong> — add an entry to <code>js/tiles-data.js</code> and a file in <code>tiles/</code>.</li>
+  </ul>
+
+  <h2>The 4 Zones</h2>
+  <table>
+    <thead><tr><th>Zone</th><th>Theme</th><th>Color</th><th>Example tiles</th></tr></thead>
+    <tbody>
+      <tr><td><span class="badge blue">Z1</span></td><td>Deal Execution</td><td>🔵 Blue</td><td>Account Management · Call Prep · Objection Handling</td></tr>
+      <tr><td><span class="badge green">Z2</span></td><td>Revenue Intelligence</td><td>🟢 Green</td><td>Forecasting · Risk &amp; Churn · Pipeline Hygiene</td></tr>
+      <tr><td><span class="badge orange">Z3</span></td><td>AI Fluency</td><td>🟠 Orange</td><td>AI Prospecting · Prompt Eng · AI Demos</td></tr>
+      <tr><td><span class="badge purple">Z4</span></td><td>Enterprise Navigation</td><td>🟣 Purple</td><td>Procurement · Stakeholder Maps · Compliance</td></tr>
+    </tbody>
+  </table>
+
+  <h2>The 16 Tiles</h2>
+  <table>
+    <thead><tr><th>#</th><th>Tile</th><th>Zone</th><th>Status</th><th>Roles</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>Account Management</td><td>Z1</td><td>✅ live</td><td>AM · CSM · AE</td></tr>
+      <tr><td>2</td><td>Call Preparation</td><td>Z1</td><td>✅ live</td><td>SDR · AE · AM</td></tr>
+      <tr><td>3</td><td>Objection Handling</td><td>Z1</td><td>✅ live</td><td>SDR · AE · AM</td></tr>
+      <tr><td>4</td><td>Negotiation &amp; Closing</td><td>Z1</td><td>🟡 stub</td><td>AE · AM</td></tr>
+      <tr><td>5</td><td>Forecasting</td><td>Z2</td><td>✅ live</td><td>AE · AM</td></tr>
+      <tr><td>6</td><td>Risk &amp; Churn Control</td><td>Z2</td><td>✅ live</td><td>AM · CSM</td></tr>
+      <tr><td>7</td><td>Pipeline Hygiene</td><td>Z2</td><td>🟡 stub</td><td>SDR · AE</td></tr>
+      <tr><td>8</td><td>Win/Loss Analysis</td><td>Z2</td><td>🟡 stub</td><td>AE · AM</td></tr>
+      <tr><td>9</td><td>AI-Powered Prospecting</td><td>Z3</td><td>✅ live</td><td>SDR · AE</td></tr>
+      <tr><td>10</td><td>Prompt Engineering for Sales</td><td>Z3</td><td>🟡 stub</td><td>SDR · AE · AM</td></tr>
+      <tr><td>11</td><td>AI-Augmented Demos</td><td>Z3</td><td>🟡 stub</td><td>AE</td></tr>
+      <tr><td>12</td><td>Competitive AI Intel</td><td>Z3</td><td>🟡 stub</td><td>AE · AM · SDR</td></tr>
+      <tr><td>13</td><td>Procurement Playbook</td><td>Z4</td><td>🟡 stub</td><td>AE · AM</td></tr>
+      <tr><td>14</td><td>Multi-Stakeholder Mapping</td><td>Z4</td><td>🟡 stub</td><td>AE · AM</td></tr>
+      <tr><td>15</td><td>Legal &amp; Compliance</td><td>Z4</td><td>🟡 stub</td><td>AE · AM</td></tr>
+      <tr><td>16</td><td>Champion Building</td><td>Z4</td><td>🟡 stub</td><td>AE · AM · CSM</td></tr>
+    </tbody>
+  </table>
+
+  <p><strong>Live</strong> = deep-built page with prompts, KPIs, and full playbook.
+  <strong>Stub</strong> = navigable placeholder, slated for production.</p>
+
+  <h2>Quick Start</h2>
+
+  <h3>1. Open it</h3>
+  <p>The simplest path — no server, no install:</p>
+  <pre><code># Windows
+start index.html
+
+# macOS
+open index.html
+
+# Linux
+xdg-open index.html</code></pre>
+
+  <h3>2. (Optional) Serve it locally</h3>
+  <p>If your browser blocks something on <code>file://</code> (rare, but possible for clipboard APIs in strict modes):</p>
+  <pre><code>python3 -m http.server 8080
+# Then open http://localhost:8080</code></pre>
+
+  <h2>Project Structure</h2>
+  <pre><code>sales-hub-build/
+├── index.html              # Landing page — hero, filters, tile grid
+├── css/
+│   └── styles.css          # Theme tokens + all styling
+├── js/
+│   ├── tiles-data.js       # window.TILES (16 entries) + window.ZONES (4)
+│   └── main.js             # Render grid, filter, copy prompts, scrollspy
+├── tiles/
+│   ├── account-management.html       ✅ live
+│   ├── call-preparation.html         ✅ live
+│   ├── objection-handling.html       ✅ live
+│   ├── forecasting.html              ✅ live
+│   ├── risk-churn-control.html       ✅ live
+│   ├── ai-powered-prospecting.html   ✅ live
+│   └── ... 10 more stubs
+├── CLAUDE.md               # AI agent instructions
+├── README.md               # human-facing overview
+└── README.html             # ← you are here</code></pre>
+
+  <h2>How filtering works</h2>
+  <p>The landing page filters the tile grid in real time, fully client-side:</p>
+  <ul>
+    <li><strong>Role select</strong> — <code>SDR / AE / AM / CSM</code> — keeps only tiles whose <code>roles[]</code> includes the selection.</li>
+    <li><strong>Vertical select</strong> — <code>Pharma / Legal / Tax / Health / Finance / IP</code> — same logic on <code>verticals[]</code>.</li>
+    <li><strong>Search box</strong> — case-insensitive substring match against tile <code>title + promise</code>.</li>
+  </ul>
+  <p>All three filters compose. Reset link clears them all.</p>
+
+  <h2>How to add a tile</h2>
+  <p>Two steps. Total time: ~3 minutes.</p>
+
+  <h3>Step 1 — Add it to the data file</h3>
+  <p><code>js/tiles-data.js</code>:</p>
+  <pre><code>{
+  slug: 'discovery-calls',        // kebab-case; matches file in tiles/
+  title: 'Discovery Calls',
+  zone: 1,                         // 1 | 2 | 3 | 4
+  icon: '◐',                       // single unicode glyph
+  promise: 'Pull pain in 12 minutes flat. No happy-ears.',
+  status: 'live',                  // 'live' | 'stub'
+  roles: ['SDR', 'AE'],
+  verticals: ['Pharma', 'Legal', 'Tax', 'Health', 'Finance', 'IP'],
+  users: 0,                        // optional, live only
+  updated: '2026-05-15',           // optional, live only
+}</code></pre>
+
+  <h3>Step 2 — Create the page</h3>
+  <p><code>tiles/discovery-calls.html</code> — copy the structure of an existing live tile (e.g., <code>tiles/call-preparation.html</code>). Use <code>&lt;button class="prompt-copy"&gt;Copy&lt;/button&gt;</code> next to <code>&lt;pre class="prompt-body"&gt;</code> blocks for free clipboard support.</p>
+  <p>Refresh <code>index.html</code>. Done.</p>
+
+  <h2>Theming</h2>
+  <p>All design tokens live at the top of <code>css/styles.css</code> under <code>:root</code>:</p>
+  <pre><code>--bg: #0A1628;          /* navy floor */
+--bg-card: #142745;     /* tiles */
+--accent: #00E0FF;      /* electric cyan */
+--zone-1: #4F9BFF;      /* Deal Execution */
+--zone-2: #3DDC97;      /* Revenue Intelligence */
+--zone-3: #FF9F45;      /* AI Fluency */
+--zone-4: #B388FF;      /* Enterprise Navigation */</code></pre>
+  <p>Change a token, refresh, ship.</p>
+
+  <h2>Philosophy</h2>
+  <blockquote>
+    <strong>Static beats stack.</strong> A sales-enablement catalog doesn't need React — it needs to load instantly, render everywhere, and survive a decade of browser churn. Every line of build tooling you skip today is a line you don't owe maintenance to in 2031.
+  </blockquote>
+
+  <h2>Roadmap</h2>
+  <p>Short version: ship the remaining 10 stubs as live tiles, one zone at a time.</p>
+  <ul>
+    <li><strong>Z2 next</strong> — Pipeline Hygiene · Win/Loss Analysis</li>
+    <li><strong>Z3 next</strong> — Prompt Engineering for Sales · Competitive AI Intel</li>
+    <li><strong>Z4 next</strong> — Procurement Playbook · Multi-Stakeholder Mapping</li>
+    <li><strong>Z1 close-out</strong> — Negotiation &amp; Closing</li>
+  </ul>
+
+  <div class="footer">
+    Built for reps, by reps · Corporate Publishing · v1 · 2026
+  </div>
+
+</div>
+</body>
+</html>
