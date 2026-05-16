@@ -13,7 +13,7 @@
 
 <header class="topbar">
   <div class="topbar-inner">
-    <a href="../index.html" class="brand"><span class="brand-mark">S</span><span>Sales Hub</span><span class="brand-tag">AI-READY · v1</span></a>
+    <a href="../index.html" class="brand"><span class="brand-mark">S</span><span>Sales Hub</span><span class="brand-tag">AI-READY · v1.1</span></a>
     <div class="filters"><a href="../index.html" class="btn" style="padding:7px 14px; font-size:11px;">← All tiles</a></div>
   </div>
 </header>
@@ -22,32 +22,63 @@
   <nav class="side-nav">
     <div class="side-nav-label">On this page</div>
     <ul>
-      <li><a href="#coming-soon">Coming Soon</a></li>
+      <li><a href="#master-prompt">00 · Master Prompt</a></li>
+      <li><a href="#coming-soon">Full Playbook (coming soon)</a></li>
     </ul>
   </nav>
 
   <article>
     <header class="page-header">
-      <div class="crumbs"><a href="../index.html">Sales Hub</a> / Zone 4 · Enterprise Complexity / <span style="color:var(--zone-color)">Champion Building</span></div>
+      <div class="crumbs"><a href="../index.html">Sales Hub</a> / Zone 4 · Enterprise Navigation / <span style="color:var(--zone-color)">Champion Building</span></div>
       <h1 class="page-title">Champion Building</h1>
       <p class="page-promise">A champion without power loses. Power without a champion wastes. Build both — and give your champion the ammunition to win internally without you in the room.</p>
       <div class="page-tags">
-        <span class="tag tag-accent">For: AE · AM · CSM</span>
-        <span class="tag">Verticals: all corporate</span>
+        <span class="tag tag-accent">For: SSM · AM · CSM</span>
+        <span class="tag">Verticals: PBT · EECT</span>
         <span class="tag">Updated: coming soon</span>
       </div>
     </header>
 
+    <section class="module master-prompt" id="master-prompt">
+      <div class="module-head"><span class="module-num">00</span><h2>Master Prompt — your daily starting point</h2></div>
+      <div class="master-prompt-meta">
+        <span class="persona-chip">AM</span>
+        <span class="master-prompt-label">Primary persona · paste into Claude or ChatGPT · fill {{placeholders}} before sending</span>
+      </div>
+      <div class="prompt-body">You are an Account Manager at a corporate publisher who needs to turn a power user — someone who loves the product — into an economic champion who will defend the renewal, expand the contract, and make the case to the CFO.
+
+Account: {{account_name}}
+Current champion: {{champion_name}} ({{champion_title}})
+Champion's current standing: {{champion_standing}} (e.g., "team lead, no budget authority", "director, budget approval up to $250k")
+Business outcome they care about most: {{champion_goal}} (e.g., "reduce time to regulatory submission by 30%")
+Recent win we can attribute to our platform: {{platform_win}} (or "none documented yet")
+Renewal date: {{renewal_date}}
+
+Task: Build a 60-day champion development plan that turns this person into a CFO-ready internal sponsor.
+
+Output format:
+**Champion gap analysis** — what they have (influence, enthusiasm) vs. what they need (budget authority, executive access, business case)
+**The win story** — how to package {{platform_win}} into a one-paragraph internal ROI narrative they can forward to their CFO
+**Executive sponsor play** — when and how to introduce our VP/exec into the account, and what the champion should say to set it up
+**Business case template** — three data points the champion needs to justify renewal + expansion to a budget committee
+**Champion loyalty move** — one thing we do for this person (not the company) that deepens their personal stake in our success
+**90-day milestone** — the one moment when we'll know the champion is strong enough to carry the renewal
+
+Two-line cap per bullet. The plan must serve the champion's career, not just our deal. No fluff.
+If the champion's standing or goal is unknown, write NEEDS HUMAN INPUT — a weak champion misread as strong kills renewals.</div>
+      <button class="prompt-copy master-prompt-copy">📋 Copy Master Prompt</button>
+    </section>
+
     <section class="module stub-module" id="coming-soon">
       <div class="stub-icon">🔧</div>
-      <div class="stub-title">This tile is being built</div>
-      <div class="stub-body">Full playbook, prompt library, talk tracks, tools, KPIs, and coaching clips are coming. Check back soon.</div>
+      <div class="stub-title">Full playbook coming soon</div>
+      <div class="stub-body">Talk tracks, prompt library, tools, KPIs, and coaching clips are in production. Check back soon.</div>
       <a href="../index.html" class="btn" style="margin-top:24px; display:inline-block;">← Back to all tiles</a>
     </section>
   </article>
 </main>
 
-<footer class="footer">Sales Hub · Corporate Publishing · Built for reps, by reps · v1 · 2026</footer>
+<footer class="footer">Sales Hub · Corporate Publishing · Built for reps, by reps · v1.1 · 2026</footer>
 <script src="../js/main.js"></script>
 </body>
 </html>

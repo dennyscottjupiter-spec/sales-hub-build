@@ -13,7 +13,7 @@
 
 <header class="topbar">
   <div class="topbar-inner">
-    <a href="../index.html" class="brand"><span class="brand-mark">S</span><span>Sales Hub</span><span class="brand-tag">AI-READY · v1</span></a>
+    <a href="../index.html" class="brand"><span class="brand-mark">S</span><span>Sales Hub</span><span class="brand-tag">AI-READY · v1.1</span></a>
     <div class="filters"><a href="../index.html" class="btn" style="padding:7px 14px; font-size:11px;">← All tiles</a></div>
   </div>
 </header>
@@ -22,6 +22,7 @@
   <nav class="side-nav">
     <div class="side-nav-label">On this page</div>
     <ul>
+      <li><a href="#master-prompt">00 · Master Prompt</a></li>
       <li><a href="#playbook">01 · Playbook</a></li>
       <li><a href="#prompts">02 · Prompt Library</a></li>
       <li><a href="#talk-tracks">03 · Talk Tracks</a></li>
@@ -38,10 +39,40 @@
       <p class="page-promise">Spot at-risk renewals 90 days early. Save the 8-figure logos AI-natives are circling, before procurement gets the email.</p>
       <div class="page-tags">
         <span class="tag tag-accent">For: AM · CSM</span>
-        <span class="tag">Verticals: all corporate</span>
+        <span class="tag">Verticals: PBT · EECT</span>
         <span class="tag">Updated: 2026-05-11</span>
       </div>
     </header>
+
+    <section class="module master-prompt" id="master-prompt">
+      <div class="module-head"><span class="module-num">00</span><h2>Master Prompt — your daily starting point</h2></div>
+      <div class="master-prompt-meta">
+        <span class="persona-chip">CSM</span>
+        <span class="master-prompt-label">Primary persona · paste into Claude or ChatGPT · fill {{placeholders}} before sending</span>
+      </div>
+      <div class="prompt-body">You are a Customer Success Manager at a corporate publisher managing a portfolio of enterprise renewals where AI-native alternatives are actively courting your logos.
+
+Account under review: {{account_name}}
+Renewal date: {{renewal_date}}
+Current ACV: {{current_acv}}
+Usage signal: {{usage_signal}} (logins last 30 days, feature adoption rate, or "usage data unavailable")
+Recent account change: {{recent_account_change}} (e.g., champion left, budget cut, new AI initiative at the company)
+Competitor known to be evaluating: {{competitor}} (or "none identified")
+
+Task: Produce a 90-day churn prevention plan for this account.
+
+Output format:
+**Churn probability** (High / Medium / Low) with one-sentence rationale
+**Root cause** — the real reason this account might not renew (not the surface complaint)
+**Champion status** — is the current champion still in a position to defend the renewal? Who else needs to be mobilized?
+**90-day action plan** — three specific moves with owners and deadlines
+**Early-warning signal to watch** — the one metric or behavior that tells me this account is tipping
+**Executive play** — when and how to bring in a senior exec, and what they should say
+
+Two-line cap per bullet. No platitudes about "customer success." No fluff.
+If usage data is unavailable, write NEEDS HUMAN INPUT — never guess engagement levels.</div>
+      <button class="prompt-copy master-prompt-copy">📋 Copy Master Prompt</button>
+    </section>
 
     <section class="module" id="playbook">
       <div class="module-head"><span class="module-num">01</span><h2>Playbook — the 7-signal early-warning system</h2></div>
@@ -204,7 +235,7 @@ The top reason is what I am working on tomorrow.</div>
   </article>
 </main>
 
-<footer class="footer">Sales Hub · Corporate Publishing · Built for reps, by reps · v1 · 2026</footer>
+<footer class="footer">Sales Hub · Corporate Publishing · Built for reps, by reps · v1.1 · 2026</footer>
 <script src="../js/main.js"></script>
 </body>
 </html>

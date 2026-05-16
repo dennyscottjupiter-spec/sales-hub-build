@@ -13,7 +13,7 @@
 
 <header class="topbar">
   <div class="topbar-inner">
-    <a href="../index.html" class="brand"><span class="brand-mark">S</span><span>Sales Hub</span><span class="brand-tag">AI-READY · v1</span></a>
+    <a href="../index.html" class="brand"><span class="brand-mark">S</span><span>Sales Hub</span><span class="brand-tag">AI-READY · v1.1</span></a>
     <div class="filters"><a href="../index.html" class="btn" style="padding:7px 14px; font-size:11px;">← All tiles</a></div>
   </div>
 </header>
@@ -22,7 +22,8 @@
   <nav class="side-nav">
     <div class="side-nav-label">On this page</div>
     <ul>
-      <li><a href="#coming-soon">Coming Soon</a></li>
+      <li><a href="#master-prompt">00 · Master Prompt</a></li>
+      <li><a href="#coming-soon">Full Playbook (coming soon)</a></li>
     </ul>
   </nav>
 
@@ -32,22 +33,52 @@
       <h1 class="page-title">AI-Augmented Demos</h1>
       <p class="page-promise">Run the buyer's actual query live in the demo. The moment they see their own data — the deal moves.</p>
       <div class="page-tags">
-        <span class="tag tag-accent">For: AE · SE</span>
-        <span class="tag">Verticals: all corporate</span>
+        <span class="tag tag-accent">For: SC</span>
+        <span class="tag">Verticals: PBT · EECT</span>
         <span class="tag">Updated: coming soon</span>
       </div>
     </header>
 
+    <section class="module master-prompt" id="master-prompt">
+      <div class="module-head"><span class="module-num">00</span><h2>Master Prompt — your daily starting point</h2></div>
+      <div class="master-prompt-meta">
+        <span class="persona-chip">SC</span>
+        <span class="master-prompt-label">Primary persona · paste into Claude or ChatGPT · fill {{placeholders}} before sending</span>
+      </div>
+      <div class="prompt-body">You are a Solution Consultant at a corporate publisher preparing a live demo where you will show your platform outperforming ChatGPT on the buyer's own research or compliance use case.
+
+Account: {{account_name}}
+Buyer's use case: {{buyer_use_case}} (e.g., "tracking post-market surveillance obligations across EU markets")
+Content type your platform specializes in: {{content_type}} (e.g., "regulatory filings, pharmacovigilance databases")
+ChatGPT's known ceiling for this use case: {{chatgpt_ceiling}} (e.g., "no access to real-time regulatory updates, hallucination risk on citations")
+Demo environment: {{demo_env}} (live platform, sandbox, or recorded)
+Time available for demo: {{demo_time}} (e.g., "20 minutes")
+
+Task: Build a demo script that proves our platform beats ChatGPT on this buyer's actual problem.
+
+Output format:
+**Demo hook** — the opening 60 seconds: one question to the buyer that makes them lean in before the demo starts
+**The ChatGPT test** — run this query in ChatGPT first; show the gap (hallucination, stale data, missing citation)
+**Our platform moment** — the specific screen and action that closes the gap and makes the buyer say "oh"
+**Proof point to drop** — one customer stat or case study relevant to {{buyer_use_case}} to deploy mid-demo
+**Objection shield** — the "but ChatGPT keeps improving" line and how to answer it live
+**Demo close** — the question that turns demo excitement into a next step on the calendar
+
+Two-line cap per bullet. Every step must be executable in the demo environment. No fluff.
+If buyer use case is vague, write NEEDS HUMAN INPUT — a generic demo loses to ChatGPT every time.</div>
+      <button class="prompt-copy master-prompt-copy">📋 Copy Master Prompt</button>
+    </section>
+
     <section class="module stub-module" id="coming-soon">
       <div class="stub-icon">🔧</div>
-      <div class="stub-title">This tile is being built</div>
-      <div class="stub-body">Full playbook, prompt library, talk tracks, tools, KPIs, and coaching clips are coming. Check back soon.</div>
+      <div class="stub-title">Full playbook coming soon</div>
+      <div class="stub-body">Talk tracks, prompt library, tools, KPIs, and coaching clips are in production. Check back soon.</div>
       <a href="../index.html" class="btn" style="margin-top:24px; display:inline-block;">← Back to all tiles</a>
     </section>
   </article>
 </main>
 
-<footer class="footer">Sales Hub · Corporate Publishing · Built for reps, by reps · v1 · 2026</footer>
+<footer class="footer">Sales Hub · Corporate Publishing · Built for reps, by reps · v1.1 · 2026</footer>
 <script src="../js/main.js"></script>
 </body>
 </html>

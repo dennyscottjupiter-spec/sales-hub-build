@@ -14,7 +14,7 @@
 
 <header class="topbar">
   <div class="topbar-inner">
-    <a href="../index.html" class="brand"><span class="brand-mark">S</span><span>Sales Hub</span><span class="brand-tag">AI-READY · v1</span></a>
+    <a href="../index.html" class="brand"><span class="brand-mark">S</span><span>Sales Hub</span><span class="brand-tag">AI-READY · v1.1</span></a>
     <div class="filters"><a href="../index.html" class="btn" style="padding:7px 14px; font-size:11px;">← All tiles</a></div>
   </div>
 </header>
@@ -23,6 +23,7 @@
   <nav class="side-nav">
     <div class="side-nav-label">On this page</div>
     <ul>
+      <li><a href="#master-prompt">00 · Master Prompt</a></li>
       <li><a href="#playbook">01 · Playbook</a></li>
       <li><a href="#prompts">02 · Prompt Library</a></li>
       <li><a href="#talk-tracks">03 · Talk Tracks</a></li>
@@ -38,11 +39,40 @@
       <h1 class="page-title">Call Preparation</h1>
       <p class="page-promise">Show up sharper than any AI tool the buyer has running. A 15-minute pre-call workflow that turns commodity meetings into earned next steps.</p>
       <div class="page-tags">
-        <span class="tag tag-accent">For: SDR · AE · AM</span>
-        <span class="tag">Verticals: all corporate</span>
+        <span class="tag tag-accent">For: SC · SSM · AM</span>
+        <span class="tag">Verticals: PBT · EECT</span>
         <span class="tag">Updated: 2026-05-14</span>
       </div>
     </header>
+
+    <section class="module master-prompt" id="master-prompt">
+      <div class="module-head"><span class="module-num">00</span><h2>Master Prompt — your daily starting point</h2></div>
+      <div class="master-prompt-meta">
+        <span class="persona-chip">SSM</span>
+        <span class="master-prompt-label">Primary persona · paste into Claude or ChatGPT · fill {{placeholders}} before sending</span>
+      </div>
+      <div class="prompt-body">You are a Solution Sales Manager at a corporate publisher preparing a discovery or follow-up call with a senior buyer in {{vertical}}.
+
+Account: {{account_name}}
+Buyer: {{key_buyer}} ({{key_buyer_title}})
+Recent signal: {{recent_signal}} (LinkedIn post, earnings line, job posting, or news)
+Call objective: {{call_objective}} (e.g., "qualify budget and identify second stakeholder")
+Known AI tools the buyer uses: {{ai_tools_in_use}} (or "unknown")
+
+Task: Generate a complete pre-call brief I can read in 5 minutes.
+
+Output format:
+**Buyer hypothesis** — what this person is being measured on this quarter, inferred from their signal
+**Competitive surface** — which AI-native tool is most likely in play and why
+**3 precision questions** — questions only someone who read their signals would ask; no "challenges/pain points/priorities"
+**Opening line** — one sentence that earns the first 30 minutes without pitching
+**Pre-mortem** — two scenarios where this call goes sideways and how to recover
+**Non-negotiable next step** — the specific calendar item I should leave with
+
+Two-line cap per bullet. No generic sales advice. No fluff.
+If any input is missing, write NEEDS HUMAN INPUT — never invent buyer context.</div>
+      <button class="prompt-copy master-prompt-copy">📋 Copy Master Prompt</button>
+    </section>
 
     <section class="module" id="playbook">
       <div class="module-head"><span class="module-num">01</span><h2>Playbook — the 15-minute pre-call workflow</h2></div>
@@ -203,7 +233,7 @@ Buyer context: [PASTE]</div>
   </article>
 </main>
 
-<footer class="footer">Sales Hub · Corporate Publishing · Built for reps, by reps · v1 · 2026</footer>
+<footer class="footer">Sales Hub · Corporate Publishing · Built for reps, by reps · v1.1 · 2026</footer>
 <script src="../js/main.js"></script>
 </body>
 </html>

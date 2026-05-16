@@ -13,7 +13,7 @@
 
 <header class="topbar">
   <div class="topbar-inner">
-    <a href="../index.html" class="brand"><span class="brand-mark">S</span><span>Sales Hub</span><span class="brand-tag">AI-READY · v1</span></a>
+    <a href="../index.html" class="brand"><span class="brand-mark">S</span><span>Sales Hub</span><span class="brand-tag">AI-READY · v1.1</span></a>
     <div class="filters"><a href="../index.html" class="btn" style="padding:7px 14px; font-size:11px;">← All tiles</a></div>
   </div>
 </header>
@@ -22,7 +22,8 @@
   <nav class="side-nav">
     <div class="side-nav-label">On this page</div>
     <ul>
-      <li><a href="#coming-soon">Coming Soon</a></li>
+      <li><a href="#master-prompt">00 · Master Prompt</a></li>
+      <li><a href="#coming-soon">Full Playbook (coming soon)</a></li>
     </ul>
   </nav>
 
@@ -32,22 +33,52 @@
       <h1 class="page-title">Competitive AI Intel</h1>
       <p class="page-promise">Know what Harvey, Hebbia, and Causaly are pitching before your buyer does. A live-updated playbook for winning against AI-native rivals.</p>
       <div class="page-tags">
-        <span class="tag tag-accent">For: AE · AM</span>
-        <span class="tag">Verticals: Legal · Pharma · Finance</span>
+        <span class="tag tag-accent">For: SSM · AM · SC</span>
+        <span class="tag">Verticals: PBT · EECT</span>
         <span class="tag">Updated: coming soon</span>
       </div>
     </header>
 
+    <section class="module master-prompt" id="master-prompt">
+      <div class="module-head"><span class="module-num">00</span><h2>Master Prompt — your daily starting point</h2></div>
+      <div class="master-prompt-meta">
+        <span class="persona-chip">SSM</span>
+        <span class="master-prompt-label">Primary persona · paste into Claude or ChatGPT · fill {{placeholders}} before sending</span>
+      </div>
+      <div class="prompt-body">You are a Solution Sales Manager at a corporate publisher building a battlecard for an active deal where {{competitor_name}} (Harvey, Hebbia, Causaly, or Spellbook) has been shortlisted alongside your platform.
+
+Competitor: {{competitor_name}}
+Account where they are competing: {{account_name}}
+What the buyer has said about the competitor: {{buyer_quote}} (or "nothing yet")
+Our product category: {{product_category}}
+Our strongest advantage in this comparison: {{our_advantage}}
+The competitor's most-cited strength: {{their_strength}}
+
+Task: Produce a one-page battlecard I can use in the next discovery or competitive call.
+
+Output format:
+**What {{competitor_name}} is actually selling** — their positioning in one sentence (not ours of them)
+**Their 3 genuine strengths** — honest, not strawmen; buyers will test us if we misrepresent them
+**Their 3 structural weaknesses** — gaps that exist because of how they were built, not just features we have and they don't
+**Our winning move** — the one moment in the sales process where we pull decisively ahead; describe the exact demo or proof point
+**The question that exposes them** — one discovery question to ask the buyer that surfaces a competitor limitation without naming them
+**Lose-to signal** — the buyer behavior or statement that means {{competitor_name}} is winning and we need to escalate
+
+Two-line cap per bullet. Honest about competitor strengths — buyers respect accurate battlecards. No fluff.
+If competitor strengths are unknown, write NEEDS HUMAN INPUT — never fabricate competitor capabilities.</div>
+      <button class="prompt-copy master-prompt-copy">📋 Copy Master Prompt</button>
+    </section>
+
     <section class="module stub-module" id="coming-soon">
       <div class="stub-icon">🔧</div>
-      <div class="stub-title">This tile is being built</div>
-      <div class="stub-body">Full playbook, prompt library, talk tracks, tools, KPIs, and coaching clips are coming. Check back soon.</div>
+      <div class="stub-title">Full playbook coming soon</div>
+      <div class="stub-body">Talk tracks, prompt library, tools, KPIs, and coaching clips are in production. Check back soon.</div>
       <a href="../index.html" class="btn" style="margin-top:24px; display:inline-block;">← Back to all tiles</a>
     </section>
   </article>
 </main>
 
-<footer class="footer">Sales Hub · Corporate Publishing · Built for reps, by reps · v1 · 2026</footer>
+<footer class="footer">Sales Hub · Corporate Publishing · Built for reps, by reps · v1.1 · 2026</footer>
 <script src="../js/main.js"></script>
 </body>
 </html>

@@ -17,7 +17,7 @@
     <a href="../index.html" class="brand">
       <span class="brand-mark">S</span>
       <span>Sales Hub</span>
-      <span class="brand-tag">AI-READY · v1</span>
+      <span class="brand-tag">AI-READY · v1.1</span>
     </a>
     <div class="filters">
       <a href="../index.html" class="btn" style="padding:7px 14px; font-size:11px;">← All tiles</a>
@@ -30,6 +30,7 @@
   <nav class="side-nav">
     <div class="side-nav-label">On this page</div>
     <ul>
+      <li><a href="#master-prompt">00 · Master Prompt</a></li>
       <li><a href="#playbook">01 · Playbook</a></li>
       <li><a href="#prompts">02 · Prompt Library</a></li>
       <li><a href="#talk-tracks">03 · Talk Tracks</a></li>
@@ -45,11 +46,40 @@
       <h1 class="page-title">Account Management</h1>
       <p class="page-promise">Grow accounts without losing them to AI-native upstarts. A 90-day operating cadence built for AMs and CSMs whose biggest renewals are now being courted by Harvey, Hebbia and Causaly.</p>
       <div class="page-tags">
-        <span class="tag tag-accent">For: AM · CSM · AE</span>
-        <span class="tag">Verticals: Pharma · Legal · Tax · Health · Finance · IP</span>
+        <span class="tag tag-accent">For: AM · CSM · SSM</span>
+        <span class="tag">Verticals: PBT · EECT</span>
         <span class="tag">Updated: 2026-05-12</span>
       </div>
     </header>
+
+    <section class="module master-prompt" id="master-prompt">
+      <div class="module-head"><span class="module-num">00</span><h2>Master Prompt — your daily starting point</h2></div>
+      <div class="master-prompt-meta">
+        <span class="persona-chip">AM</span>
+        <span class="master-prompt-label">Primary persona · paste into Claude or ChatGPT · fill {{placeholders}} before sending</span>
+      </div>
+      <div class="prompt-body">You are an Account Manager at a corporate publisher selling research, regulatory, and scientific intelligence platforms into {{vertical}} (PBT or EECT).
+
+Account: {{account_name}}
+Primary buyer: {{key_buyer}} ({{key_buyer_title}})
+Recent signal: {{recent_signal}} (earnings call, press release, org change, or renewal conversation)
+Contract renewal date: {{renewal_date}}
+Current product footprint: {{current_products}}
+
+Task: Analyze this account and produce a 90-day expansion plan that defends the renewal AND grows TCV against AI-native alternatives (Harvey, Hebbia, Causaly, or equivalent).
+
+Output format:
+**Renewal Risk Score** (1–5, with one-sentence rationale)
+**Top 3 AI-native threats** in this account right now
+**Expansion play** — one product or use case to add, with the business case in their words
+**QBR agenda** — five agenda items max, ordered by what the buyer cares about (not what we want to present)
+**Champion health check** — is the current champion still the right person? Who else should we be talking to?
+**Next action** — one concrete step for this week
+
+Caps per bullet: two lines max. No marketing language. No fluff.
+If you don't have data for a field, write NEEDS HUMAN INPUT — never guess.</div>
+      <button class="prompt-copy master-prompt-copy">📋 Copy Master Prompt</button>
+    </section>
 
     <!-- 01 PLAYBOOK -->
     <section class="module" id="playbook">
@@ -422,7 +452,7 @@ Rank reasons by probability. The top one is what I am working on tomorrow.</div>
 </main>
 
 <footer class="footer">
-  Sales Hub · Corporate Publishing · Built for reps, by reps · v1 · 2026
+  Sales Hub · Corporate Publishing · Built for reps, by reps · v1.1 · 2026
 </footer>
 
 <script src="../js/main.js"></script>

@@ -1,6 +1,8 @@
-// Sales Hub — 16-tile architecture
+// Sales Hub — 15-tile architecture  (v1.1)
 // status: 'live' = deep-built page, 'stub' = coming-soon stub
 // zone: 1=Deal Execution, 2=Revenue Intelligence, 3=AI Fluency, 4=Enterprise Nav
+// roles: AM · CSM · SC (Solution Consultant) · SSM (Solution Sales Manager)
+// verticals: PBT (Pharma & Biotech) · EECT (Eng, Energy, Chemistry & Tech)
 
 window.TILES = [
   // Zone 1 — Deal Execution
@@ -11,8 +13,8 @@ window.TILES = [
     icon: '◐',
     promise: 'Grow accounts without losing them to AI-native upstarts. Expansion plays, QBRs that stick.',
     status: 'live',
-    roles: ['AM', 'CSM', 'AE'],
-    verticals: ['Pharma', 'Legal', 'Tax', 'Health', 'Finance', 'IP'],
+    roles: ['AM', 'CSM', 'SSM'],
+    verticals: ['PBT', 'EECT'],
     users: 142,
     updated: '2026-05-12',
   },
@@ -23,8 +25,8 @@ window.TILES = [
     icon: '◑',
     promise: 'Show up sharper than any AI tool the buyer has running. 15-min pre-call workflow.',
     status: 'live',
-    roles: ['SDR', 'AE', 'AM'],
-    verticals: ['Pharma', 'Legal', 'Tax', 'Health', 'Finance', 'IP'],
+    roles: ['SC', 'SSM', 'AM'],
+    verticals: ['PBT', 'EECT'],
     users: 218,
     updated: '2026-05-14',
   },
@@ -35,8 +37,8 @@ window.TILES = [
     icon: '◒',
     promise: 'Disarm "why pay when ChatGPT is free?" with proof, not pleas.',
     status: 'live',
-    roles: ['SDR', 'AE', 'AM'],
-    verticals: ['Pharma', 'Legal', 'Tax', 'Health', 'Finance', 'IP'],
+    roles: ['SC', 'SSM', 'AM'],
+    verticals: ['PBT', 'EECT'],
     users: 196,
     updated: '2026-05-13',
   },
@@ -47,8 +49,8 @@ window.TILES = [
     icon: '◓',
     promise: 'Hold price against procurement when AI-native rivals undercut by 40%.',
     status: 'stub',
-    roles: ['AE', 'AM'],
-    verticals: ['Pharma', 'Legal', 'Tax', 'Health', 'Finance', 'IP'],
+    roles: ['SSM', 'AM'],
+    verticals: ['PBT', 'EECT'],
   },
 
   // Zone 2 — Revenue Intelligence
@@ -59,8 +61,8 @@ window.TILES = [
     icon: '◇',
     promise: 'Submit a number you can defend. Cut commit slippage and shrink the gap to actual.',
     status: 'live',
-    roles: ['AE', 'AM'],
-    verticals: ['Pharma', 'Legal', 'Tax', 'Health', 'Finance', 'IP'],
+    roles: ['SSM', 'AM'],
+    verticals: ['PBT', 'EECT'],
     users: 89,
     updated: '2026-05-10',
   },
@@ -72,7 +74,7 @@ window.TILES = [
     promise: 'Spot at-risk renewals 90 days early. Save the 8-figure logos AI-natives are circling.',
     status: 'live',
     roles: ['AM', 'CSM'],
-    verticals: ['Pharma', 'Legal', 'Tax', 'Health', 'Finance', 'IP'],
+    verticals: ['PBT', 'EECT'],
     users: 124,
     updated: '2026-05-11',
   },
@@ -83,8 +85,8 @@ window.TILES = [
     icon: '◆',
     promise: 'Kill ghost deals fast. A clean pipeline beats a fat one — every quarter.',
     status: 'stub',
-    roles: ['SDR', 'AE'],
-    verticals: ['Pharma', 'Legal', 'Tax', 'Health', 'Finance', 'IP'],
+    roles: ['SC', 'SSM'],
+    verticals: ['PBT', 'EECT'],
   },
   {
     slug: 'win-loss-analysis',
@@ -93,8 +95,8 @@ window.TILES = [
     icon: '◊',
     promise: 'Learn why deals slip to Harvey or Causaly — turn losses into next-quarter wins.',
     status: 'stub',
-    roles: ['AE', 'AM'],
-    verticals: ['Legal', 'Pharma'],
+    roles: ['SSM', 'AM'],
+    verticals: ['PBT', 'EECT'],
   },
 
   // Zone 3 — AI Fluency
@@ -105,8 +107,8 @@ window.TILES = [
     icon: '◉',
     promise: 'Find named buyers in 10 minutes, not 10 hours. AI-stacked outbound that books.',
     status: 'live',
-    roles: ['SDR', 'AE'],
-    verticals: ['Pharma', 'Legal', 'Tax', 'Health', 'Finance', 'IP'],
+    roles: ['SC', 'SSM'],
+    verticals: ['PBT', 'EECT'],
     users: 263,
     updated: '2026-05-15',
   },
@@ -117,8 +119,8 @@ window.TILES = [
     icon: '◎',
     promise: 'Stop writing bad prompts. Templates that actually move pipeline.',
     status: 'stub',
-    roles: ['SDR', 'AE', 'AM'],
-    verticals: ['Pharma', 'Legal', 'Tax', 'Health', 'Finance', 'IP'],
+    roles: ['SC', 'SSM', 'AM'],
+    verticals: ['PBT', 'EECT'],
   },
   {
     slug: 'ai-augmented-demos',
@@ -127,8 +129,8 @@ window.TILES = [
     icon: '○',
     promise: 'Demos that show our content beating ChatGPT live — on the buyer\'s own use case.',
     status: 'stub',
-    roles: ['AE'],
-    verticals: ['Pharma', 'Legal', 'Tax'],
+    roles: ['SC'],
+    verticals: ['PBT', 'EECT'],
   },
   {
     slug: 'competitive-ai-intel',
@@ -137,21 +139,11 @@ window.TILES = [
     icon: '●',
     promise: 'Live battlecards on Harvey, Hebbia, Causaly, Spellbook. Updated weekly.',
     status: 'stub',
-    roles: ['AE', 'AM', 'SDR'],
-    verticals: ['Legal', 'Pharma'],
+    roles: ['SSM', 'AM', 'SC'],
+    verticals: ['PBT', 'EECT'],
   },
 
   // Zone 4 — Enterprise Navigation
-  {
-    slug: 'procurement-playbook',
-    title: 'Procurement Playbook',
-    zone: 4,
-    icon: '□',
-    promise: 'Navigate procurement gauntlets without losing 30% of TCV.',
-    status: 'stub',
-    roles: ['AE', 'AM'],
-    verticals: ['Pharma', 'Legal', 'Tax', 'Health', 'Finance', 'IP'],
-  },
   {
     slug: 'multi-stakeholder-mapping',
     title: 'Multi-Stakeholder Mapping',
@@ -159,8 +151,8 @@ window.TILES = [
     icon: '▢',
     promise: 'Map 8-12 buyers per enterprise deal. Avoid the single-champion trap.',
     status: 'stub',
-    roles: ['AE', 'AM'],
-    verticals: ['Pharma', 'Legal', 'Tax', 'Health', 'Finance', 'IP'],
+    roles: ['SSM', 'AM'],
+    verticals: ['PBT', 'EECT'],
   },
   {
     slug: 'legal-compliance',
@@ -169,8 +161,8 @@ window.TILES = [
     icon: '▣',
     promise: 'GDPR, HIPAA, AI-Act-ready answers procurement asks before you can say "AI".',
     status: 'stub',
-    roles: ['AE', 'AM'],
-    verticals: ['Pharma', 'Legal', 'Health', 'Finance'],
+    roles: ['SSM', 'AM'],
+    verticals: ['PBT', 'EECT'],
   },
   {
     slug: 'champion-building',
@@ -179,8 +171,8 @@ window.TILES = [
     icon: '▤',
     promise: 'Build economic champions, not just users. Multi-year mandate, not a renewal.',
     status: 'stub',
-    roles: ['AE', 'AM', 'CSM'],
-    verticals: ['Pharma', 'Legal', 'Tax', 'Health', 'Finance', 'IP'],
+    roles: ['SSM', 'AM', 'CSM'],
+    verticals: ['PBT', 'EECT'],
   },
 ];
 

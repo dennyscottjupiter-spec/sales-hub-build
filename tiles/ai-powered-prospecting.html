@@ -13,7 +13,7 @@
 
 <header class="topbar">
   <div class="topbar-inner">
-    <a href="../index.html" class="brand"><span class="brand-mark">S</span><span>Sales Hub</span><span class="brand-tag">AI-READY · v1</span></a>
+    <a href="../index.html" class="brand"><span class="brand-mark">S</span><span>Sales Hub</span><span class="brand-tag">AI-READY · v1.1</span></a>
     <div class="filters"><a href="../index.html" class="btn" style="padding:7px 14px; font-size:11px;">← All tiles</a></div>
   </div>
 </header>
@@ -22,6 +22,7 @@
   <nav class="side-nav">
     <div class="side-nav-label">On this page</div>
     <ul>
+      <li><a href="#master-prompt">00 · Master Prompt</a></li>
       <li><a href="#playbook">01 · Playbook</a></li>
       <li><a href="#prompts">02 · Prompt Library</a></li>
       <li><a href="#talk-tracks">03 · Talk Tracks</a></li>
@@ -37,11 +38,40 @@
       <h1 class="page-title">AI-Powered Prospecting</h1>
       <p class="page-promise">Find the right buyer in 8 minutes. Build a personalised sequence in 4. Book the meeting before your competitor finishes their coffee.</p>
       <div class="page-tags">
-        <span class="tag tag-accent">For: SDR · AE</span>
-        <span class="tag">Verticals: all corporate</span>
+        <span class="tag tag-accent">For: SC · SSM</span>
+        <span class="tag">Verticals: PBT · EECT</span>
         <span class="tag">Updated: 2026-05-15</span>
       </div>
     </header>
+
+    <section class="module master-prompt" id="master-prompt">
+      <div class="module-head"><span class="module-num">00</span><h2>Master Prompt — your daily starting point</h2></div>
+      <div class="master-prompt-meta">
+        <span class="persona-chip">SC</span>
+        <span class="master-prompt-label">Primary persona · paste into Claude or ChatGPT · fill {{placeholders}} before sending</span>
+      </div>
+      <div class="prompt-body">You are a Solution Consultant at a corporate publisher building a prospecting list for outbound into {{vertical}} (PBT or EECT).
+
+Target segment: {{target_segment}} (e.g., "VP Regulatory Affairs at pharma companies with 5,000+ employees")
+Territory or named accounts: {{territory}} (or "open territory")
+Your product category: {{product_category}}
+One recent trigger event in the vertical: {{trigger_event}} (regulatory change, M&A, funding round, conference, or job posting wave)
+AI-native competitor most active in this segment: {{ai_competitor}}
+
+Task: Build me a prospecting brief I can use to identify and message 10 named buyers this week.
+
+Output format:
+**Ideal Buyer Profile** — the three firmographic signals that predict a deal, specific to this segment
+**5 sources to find named buyers** — specific platforms, search strings, or data signals (not generic "LinkedIn")
+**Trigger-based opening line** — one outreach sentence anchored to {{trigger_event}}; no templates, no "I hope this finds you well"
+**The 3 buying signals that mean someone is hot** — behavioral or firmographic indicators worth prioritizing
+**AI-native threat angle** — one line that acknowledges {{ai_competitor}} without badmouthing it; turns their presence into urgency
+**This week's action** — the specific search or list-build step I do first
+
+Two-line cap per bullet. Specificity required — no generic prospecting advice. No fluff.
+If territory or trigger event is unknown, write NEEDS HUMAN INPUT.</div>
+      <button class="prompt-copy master-prompt-copy">📋 Copy Master Prompt</button>
+    </section>
 
     <section class="module" id="playbook">
       <div class="module-head"><span class="module-num">01</span><h2>Playbook — the AI-stacked prospecting workflow</h2></div>
@@ -231,7 +261,7 @@ Then write the exact reply I should send in under 40 words. Match their tone.</d
   </article>
 </main>
 
-<footer class="footer">Sales Hub · Corporate Publishing · Built for reps, by reps · v1 · 2026</footer>
+<footer class="footer">Sales Hub · Corporate Publishing · Built for reps, by reps · v1.1 · 2026</footer>
 <script src="../js/main.js"></script>
 </body>
 </html>

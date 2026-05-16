@@ -4,7 +4,7 @@ Project-level guidance for Claude Code when working in this repository.
 
 ## What this project is
 
-**Sales Hub** is a static, single-page web app — a 16-tile playbook for corporate-publishing sales reps who need to out-sell AI-native rivals (Harvey, Hebbia, Causaly, Spellbook, ChatGPT) in 2026.
+**Sales Hub** is a static, single-page web app — a 15-tile playbook (v1.1) for corporate-publishing sales reps who need to out-sell AI-native rivals (Harvey, Hebbia, Causaly, Spellbook, ChatGPT) in 2026.
 
 - Zero build step. Plain HTML / CSS / vanilla JS.
 - No backend, no dependencies, no package manager.
@@ -20,14 +20,14 @@ sales-hub-build/
 ├── js/
 │   ├── tiles-data.js       # Single source of truth: window.TILES + window.ZONES
 │   └── main.js             # Tile rendering, filters, copy-to-clipboard, scrollspy
-└── tiles/                  # 16 per-tile pages (6 live, 10 stubs)
+└── tiles/                  # 15 per-tile pages (6 live, 9 stubs)
     ├── account-management.html
     ├── call-preparation.html
     ├── objection-handling.html
     ├── forecasting.html
     ├── risk-churn-control.html
     ├── ai-powered-prospecting.html
-    └── ... (10 "coming soon" stubs)
+    └── ... (9 "coming soon" stubs)
 ```
 
 ### Key concepts
@@ -39,8 +39,9 @@ sales-hub-build/
   - Zone 3 · AI Fluency (orange `#FF9F45`)
   - Zone 4 · Enterprise Navigation (purple `#B388FF`)
 - **Status** — `live` (deep-built page) or `stub` (coming-soon placeholder).
-- **Roles** — `SDR`, `AE`, `AM`, `CSM`. Used by the role filter.
-- **Verticals** — `Pharma`, `Legal`, `Tax`, `Health`, `Finance`, `IP`. Used by the vertical filter.
+- **Roles** — `AM`, `CSM`, `SC` (Solution Consultant), `SSM` (Solution Sales Manager). Used by the role filter.
+- **Verticals** — `PBT` (Pharma & Biotech) · `EECT` (Eng, Energy, Chemistry & Tech). Used by the vertical filter.
+- **Master Prompt** — section `00` on every tile page. A persona-specific copy-pasteable prompt with `{{placeholder}}` variables and an anti-hallucination guardrail. Wired to the same `.prompt-copy` JS as the prompt library.
 
 ## How to run / develop
 

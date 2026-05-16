@@ -930,6 +930,77 @@ button { font-family: inherit; }
   line-height: 1.6;
 }
 
+/* -------------------- Master Prompt (section 00) -------------------- */
+
+.master-prompt {
+  background: color-mix(in srgb, var(--zone-color, var(--accent)) 6%, var(--bg-card));
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--zone-color, var(--accent));
+  border-radius: var(--radius);
+  padding: 24px 26px 28px;
+  margin-bottom: 28px;
+}
+
+.master-prompt .module-head {
+  margin-bottom: 10px;
+}
+
+.master-prompt-meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.persona-chip {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  padding: 4px 10px;
+  border-radius: 2px;
+  background: var(--zone-color, var(--accent));
+  color: var(--bg);
+}
+
+.master-prompt-label {
+  font-size: 12.5px;
+  color: var(--text-dim);
+}
+
+.master-prompt .prompt-body {
+  font-size: 12.5px;
+  line-height: 1.7;
+  margin-bottom: 16px;
+  border-left: 2px solid var(--zone-color, var(--accent));
+}
+
+.master-prompt-copy {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  background: transparent;
+  border: 1.5px solid var(--zone-color, var(--accent));
+  color: var(--zone-color, var(--accent));
+  padding: 8px 18px;
+  border-radius: 3px;
+  cursor: pointer;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  transition: all 140ms ease;
+}
+
+.master-prompt-copy:hover {
+  background: var(--zone-color, var(--accent));
+  color: var(--bg);
+}
+
+.master-prompt-copy.copied {
+  border-color: var(--zone-2);
+  color: var(--zone-2);
+}
+
 /* -------------------- Utilities -------------------- */
 
 .hidden { display: none !important; }

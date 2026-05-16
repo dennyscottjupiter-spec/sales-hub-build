@@ -2,9 +2,9 @@
 
 > The sales floor that **out-thinks AI** — not the one it replaces.
 
-A static, zero-dependency web app: 16 sales tiles organized into 4 strategic zones, built for reps selling into **Pharma, Legal, Tax, Health, Finance, and IP** while Harvey, Hebbia, Causaly, and ChatGPT reshape every buyer's expectations.
+A static, zero-dependency web app: 15 sales tiles organized into 4 strategic zones, built for reps selling into **PBT (Pharma & Biotech)** and **EECT (Eng, Energy, Chemistry & Tech)** while Harvey, Hebbia, Causaly, and ChatGPT reshape every buyer's expectations. Each tile ships with a copy-pasteable **Master Prompt** — a persona-specific daily starting point.
 
-![Status](https://img.shields.io/badge/status-v1-00E0FF) ![Stack](https://img.shields.io/badge/stack-vanilla_HTML_CSS_JS-4F9BFF) ![Build](https://img.shields.io/badge/build-none_required-3DDC97)
+![Status](https://img.shields.io/badge/status-v1.1-00E0FF) ![Stack](https://img.shields.io/badge/stack-vanilla_HTML_CSS_JS-4F9BFF) ![Build](https://img.shields.io/badge/build-none_required-3DDC97)
 
 ---
 
@@ -24,30 +24,31 @@ A static, zero-dependency web app: 16 sales tiles organized into 4 strategic zon
 | Z1   | Deal Execution        | 🔵 Blue   | Account Management, Call Preparation, Objection Handling   |
 | Z2   | Revenue Intelligence  | 🟢 Green  | Forecasting, Risk & Churn Control, Pipeline Hygiene        |
 | Z3   | AI Fluency            | 🟠 Orange | AI-Powered Prospecting, Prompt Engineering, AI-Augmented Demos |
-| Z4   | Enterprise Navigation | 🟣 Purple | Procurement Playbook, Multi-Stakeholder Mapping, Compliance |
+| Z4   | Enterprise Navigation | 🟣 Purple | Multi-Stakeholder Mapping, Legal & Compliance, Champion Building |
 
 ---
 
-## The 16 Tiles
+## The 15 Tiles (v1.1)
 
-| # | Tile | Zone | Status | Roles |
-|---|------|------|--------|-------|
-| 1 | Account Management | Z1 | ✅ live | AM · CSM · AE |
-| 2 | Call Preparation | Z1 | ✅ live | SDR · AE · AM |
-| 3 | Objection Handling | Z1 | ✅ live | SDR · AE · AM |
-| 4 | Negotiation & Closing | Z1 | 🟡 stub | AE · AM |
-| 5 | Forecasting | Z2 | ✅ live | AE · AM |
-| 6 | Risk & Churn Control | Z2 | ✅ live | AM · CSM |
-| 7 | Pipeline Hygiene | Z2 | 🟡 stub | SDR · AE |
-| 8 | Win/Loss Analysis | Z2 | 🟡 stub | AE · AM |
-| 9 | AI-Powered Prospecting | Z3 | ✅ live | SDR · AE |
-| 10 | Prompt Engineering for Sales | Z3 | 🟡 stub | SDR · AE · AM |
-| 11 | AI-Augmented Demos | Z3 | 🟡 stub | AE |
-| 12 | Competitive AI Intel | Z3 | 🟡 stub | AE · AM · SDR |
-| 13 | Procurement Playbook | Z4 | 🟡 stub | AE · AM |
-| 14 | Multi-Stakeholder Mapping | Z4 | 🟡 stub | AE · AM |
-| 15 | Legal & Compliance | Z4 | 🟡 stub | AE · AM |
-| 16 | Champion Building | Z4 | 🟡 stub | AE · AM · CSM |
+All 15 tiles ship with a **Master Prompt** (section 00) — a persona-specific, copy-pasteable prompt with `{{placeholder}}` variables and an anti-hallucination guardrail.
+
+| # | Tile | Zone | Status | Roles | Master Prompt Persona |
+|---|------|------|--------|-------|-----------------------|
+| 1 | Account Management | Z1 | ✅ live | AM · CSM · SSM | AM |
+| 2 | Call Preparation | Z1 | ✅ live | SC · SSM · AM | SSM |
+| 3 | Objection Handling | Z1 | ✅ live | SC · SSM · AM | SSM |
+| 4 | Negotiation & Closing | Z1 | 🟡 stub | SSM · AM | SSM |
+| 5 | Forecasting | Z2 | ✅ live | SSM · AM | SSM |
+| 6 | Risk & Churn Control | Z2 | ✅ live | AM · CSM | CSM |
+| 7 | Pipeline Hygiene | Z2 | 🟡 stub | SC · SSM | SSM |
+| 8 | Win/Loss Analysis | Z2 | 🟡 stub | SSM · AM | SSM |
+| 9 | AI-Powered Prospecting | Z3 | ✅ live | SC · SSM | SC |
+| 10 | Prompt Engineering for Sales | Z3 | 🟡 stub | SC · SSM · AM | SC |
+| 11 | AI-Augmented Demos | Z3 | 🟡 stub | SC | SC |
+| 12 | Competitive AI Intel | Z3 | 🟡 stub | SSM · AM · SC | SSM |
+| 13 | Multi-Stakeholder Mapping | Z4 | 🟡 stub | SSM · AM | AM |
+| 14 | Legal & Compliance | Z4 | 🟡 stub | SSM · AM | SSM |
+| 15 | Champion Building | Z4 | 🟡 stub | SSM · AM · CSM | AM |
 
 **Live = deep-built page with prompts, KPIs, and playbook.**
 **Stub = navigable placeholder, slated for production.**
@@ -92,7 +93,7 @@ sales-hub-build/
 ├── css/
 │   └── styles.css          # Theme tokens + all styling
 ├── js/
-│   ├── tiles-data.js       # window.TILES (16 entries) + window.ZONES (4)
+│   ├── tiles-data.js       # window.TILES (15 entries) + window.ZONES (4)
 │   └── main.js             # Render grid, filter, copy prompts, scrollspy
 ├── tiles/
 │   ├── account-management.html       ✅ live
@@ -113,8 +114,8 @@ sales-hub-build/
 
 The landing page filters the tile grid in real time, fully client-side:
 
-- **Role select** — `SDR / AE / AM / CSM` — keeps only tiles whose `roles[]` includes the selection.
-- **Vertical select** — `Pharma / Legal / Tax / Health / Finance / IP` — same logic on `verticals[]`.
+- **Role select** — `AM / CSM / SC / SSM` — keeps only tiles whose `roles[]` includes the selection.
+- **Vertical select** — `PBT / EECT` — same logic on `verticals[]`.
 - **Search box** — case-insensitive substring match against tile `title + promise`.
 
 All three filters compose. Reset link clears them all.
@@ -137,8 +138,8 @@ Two steps. Total time: ~3 minutes.
   icon: '◐',                       // a single unicode glyph
   promise: 'Pull pain in 12 minutes flat. No happy-ears.',
   status: 'live',                  // 'live' | 'stub'
-  roles: ['SDR', 'AE'],
-  verticals: ['Pharma', 'Legal', 'Tax', 'Health', 'Finance', 'IP'],
+  roles: ['SC', 'SSM'],            // AM | CSM | SC | SSM
+  verticals: ['PBT', 'EECT'],      // PBT | EECT
   users: 0,                        // optional, live only
   updated: '2026-05-15',           // optional, live only
 }
@@ -192,12 +193,12 @@ This repo is deliberately small. If a feature would require a dependency, prefer
 
 ## Roadmap
 
-Short version: ship the remaining 10 stubs as live tiles, one zone at a time.
+Short version: ship the remaining 9 stubs as live tiles, one zone at a time.
 
-- **Z2 next** — Pipeline Hygiene, Win/Loss Analysis
-- **Z3 next** — Prompt Engineering for Sales, Competitive AI Intel
-- **Z4 next** — Procurement Playbook, Multi-Stakeholder Mapping
 - **Z1 close-out** — Negotiation & Closing
+- **Z2 next** — Pipeline Hygiene, Win/Loss Analysis
+- **Z3 next** — Prompt Engineering for Sales, AI-Augmented Demos, Competitive AI Intel
+- **Z4 next** — Multi-Stakeholder Mapping, Legal & Compliance, Champion Building
 
 ---
 
@@ -207,4 +208,4 @@ Internal sales-enablement asset. Treat as proprietary unless otherwise noted.
 
 ---
 
-*Built for reps, by reps · Corporate Publishing · v1 · 2026*
+*Built for reps, by reps · Corporate Publishing · v1.1 · 2026*

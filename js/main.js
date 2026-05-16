@@ -86,7 +86,7 @@
   // ---------- Deep pages: copy prompt buttons ----------
   document.querySelectorAll('.prompt-copy').forEach(btn => {
     btn.addEventListener('click', async () => {
-      const card = btn.closest('.prompt-card');
+      const card = btn.closest('.prompt-card, .master-prompt');
       const body = card ? card.querySelector('.prompt-body') : null;
       if (!body) return;
       try {

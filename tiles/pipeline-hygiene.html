@@ -13,7 +13,7 @@
 
 <header class="topbar">
   <div class="topbar-inner">
-    <a href="../index.html" class="brand"><span class="brand-mark">S</span><span>Sales Hub</span><span class="brand-tag">AI-READY · v1</span></a>
+    <a href="../index.html" class="brand"><span class="brand-mark">S</span><span>Sales Hub</span><span class="brand-tag">AI-READY · v1.1</span></a>
     <div class="filters"><a href="../index.html" class="btn" style="padding:7px 14px; font-size:11px;">← All tiles</a></div>
   </div>
 </header>
@@ -22,7 +22,8 @@
   <nav class="side-nav">
     <div class="side-nav-label">On this page</div>
     <ul>
-      <li><a href="#coming-soon">Coming Soon</a></li>
+      <li><a href="#master-prompt">00 · Master Prompt</a></li>
+      <li><a href="#coming-soon">Full Playbook (coming soon)</a></li>
     </ul>
   </nav>
 
@@ -32,22 +33,50 @@
       <h1 class="page-title">Pipeline Hygiene</h1>
       <p class="page-promise">A clean pipeline is a predictable pipeline. Kill zombie deals before they kill your quarter.</p>
       <div class="page-tags">
-        <span class="tag tag-accent">For: AE · Manager</span>
-        <span class="tag">Verticals: all corporate</span>
+        <span class="tag tag-accent">For: SC · SSM</span>
+        <span class="tag">Verticals: PBT · EECT</span>
         <span class="tag">Updated: coming soon</span>
       </div>
     </header>
 
+    <section class="module master-prompt" id="master-prompt">
+      <div class="module-head"><span class="module-num">00</span><h2>Master Prompt — your daily starting point</h2></div>
+      <div class="master-prompt-meta">
+        <span class="persona-chip">SSM</span>
+        <span class="master-prompt-label">Primary persona · paste into Claude or ChatGPT · fill {{placeholders}} before sending</span>
+      </div>
+      <div class="prompt-body">You are a Solution Sales Manager at a corporate publisher doing your weekly pipeline review. Your pipeline has deals that haven't moved in 3+ weeks and your quarter is 6 weeks away from close.
+
+Pipeline snapshot: {{pipeline_snapshot}} (paste CRM export or list: deal name · stage · ACV · last activity date · next step)
+Quota this quarter: {{quota}}
+Pipeline coverage ratio: {{coverage_ratio}} (e.g., "3.2x")
+Deals with no activity in 21+ days: {{stale_deals}}
+
+Task: Audit this pipeline and tell me what to kill, what to save, and what to accelerate.
+
+Output format:
+**Kill list** — deals to remove from forecast this week, with one-sentence rationale per deal
+**Save list** — stale deals worth one more outreach attempt; for each: the specific reactivation message to send
+**Accelerate list** — deals close to committing that need one targeted push; for each: the exact action
+**True pipeline coverage** — recalculated after kills; can I make quota from what remains?
+**The one deal I'm lying to myself about** — the deal that feels real but has no real buying signal
+**This week's three actions** — the moves that change the coverage number, in priority order
+
+Two-line cap per bullet. Be brutally honest about each deal. No fluff.
+If last activity date or stage is unknown for a deal, write NEEDS HUMAN INPUT.</div>
+      <button class="prompt-copy master-prompt-copy">📋 Copy Master Prompt</button>
+    </section>
+
     <section class="module stub-module" id="coming-soon">
       <div class="stub-icon">🔧</div>
-      <div class="stub-title">This tile is being built</div>
-      <div class="stub-body">Full playbook, prompt library, talk tracks, tools, KPIs, and coaching clips are coming. Check back soon.</div>
+      <div class="stub-title">Full playbook coming soon</div>
+      <div class="stub-body">Talk tracks, prompt library, tools, KPIs, and coaching clips are in production. Check back soon.</div>
       <a href="../index.html" class="btn" style="margin-top:24px; display:inline-block;">← Back to all tiles</a>
     </section>
   </article>
 </main>
 
-<footer class="footer">Sales Hub · Corporate Publishing · Built for reps, by reps · v1 · 2026</footer>
+<footer class="footer">Sales Hub · Corporate Publishing · Built for reps, by reps · v1.1 · 2026</footer>
 <script src="../js/main.js"></script>
 </body>
 </html>

@@ -13,7 +13,7 @@
 
 <header class="topbar">
   <div class="topbar-inner">
-    <a href="../index.html" class="brand"><span class="brand-mark">S</span><span>Sales Hub</span><span class="brand-tag">AI-READY · v1</span></a>
+    <a href="../index.html" class="brand"><span class="brand-mark">S</span><span>Sales Hub</span><span class="brand-tag">AI-READY · v1.1</span></a>
     <div class="filters"><a href="../index.html" class="btn" style="padding:7px 14px; font-size:11px;">← All tiles</a></div>
   </div>
 </header>
@@ -22,6 +22,7 @@
   <nav class="side-nav">
     <div class="side-nav-label">On this page</div>
     <ul>
+      <li><a href="#master-prompt">00 · Master Prompt</a></li>
       <li><a href="#playbook">01 · Playbook</a></li>
       <li><a href="#prompts">02 · Prompt Library</a></li>
       <li><a href="#talk-tracks">03 · Talk Tracks</a></li>
@@ -37,11 +38,40 @@
       <h1 class="page-title">Objection Handling</h1>
       <p class="page-promise">Disarm "why pay when ChatGPT is free?" with proof, not pleas. A response library for the seven objections every corporate publishing rep will hear this year.</p>
       <div class="page-tags">
-        <span class="tag tag-accent">For: SDR · AE · AM</span>
-        <span class="tag">Verticals: all corporate</span>
+        <span class="tag tag-accent">For: SC · SSM · AM</span>
+        <span class="tag">Verticals: PBT · EECT</span>
         <span class="tag">Updated: 2026-05-13</span>
       </div>
     </header>
+
+    <section class="module master-prompt" id="master-prompt">
+      <div class="module-head"><span class="module-num">00</span><h2>Master Prompt — your daily starting point</h2></div>
+      <div class="master-prompt-meta">
+        <span class="persona-chip">SSM</span>
+        <span class="master-prompt-label">Primary persona · paste into Claude or ChatGPT · fill {{placeholders}} before sending</span>
+      </div>
+      <div class="prompt-body">You are a Solution Sales Manager at a corporate publisher facing a buyer who is evaluating whether to pay for your platform when AI tools like ChatGPT or Harvey seem "good enough."
+
+Account: {{account_name}}
+Buyer: {{key_buyer}} ({{key_buyer_title}})
+Their exact objection: {{verbatim_objection}} (quote from the call or email)
+Our product category: {{product_category}} (e.g., "regulatory intelligence" or "scientific literature platform")
+One proof point we have: {{proof_point}} (a customer stat, a case study reference, or a known limitation of the AI-native rival)
+
+Task: Reframe this objection and give me a response sequence I can use in the next meeting or email.
+
+Output format:
+**Root fear behind the objection** — what the buyer is really worried about (not what they said)
+**One-sentence reframe** — turns their objection into a risk they haven't priced in
+**Response script** — 4–6 lines, conversational, no buzzwords
+**Proof to deploy** — the specific stat or case study that lands hardest here
+**Trap question** — one question that exposes the AI tool's ceiling without badmouthing it
+**If they still push back** — a graceful concession that keeps the deal alive
+
+Two-line cap per bullet. No corporate speak. No fluff.
+If you don't have the proof point, write NEEDS HUMAN INPUT — don't fabricate evidence.</div>
+      <button class="prompt-copy master-prompt-copy">📋 Copy Master Prompt</button>
+    </section>
 
     <section class="module" id="playbook">
       <div class="module-head"><span class="module-num">01</span><h2>Playbook — the 4-step response framework</h2></div>
@@ -199,7 +229,7 @@ Tone: written by the champion to procurement, not by us to the champion.</div>
   </article>
 </main>
 
-<footer class="footer">Sales Hub · Corporate Publishing · Built for reps, by reps · v1 · 2026</footer>
+<footer class="footer">Sales Hub · Corporate Publishing · Built for reps, by reps · v1.1 · 2026</footer>
 <script src="../js/main.js"></script>
 </body>
 </html>

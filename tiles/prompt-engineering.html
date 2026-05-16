@@ -13,7 +13,7 @@
 
 <header class="topbar">
   <div class="topbar-inner">
-    <a href="../index.html" class="brand"><span class="brand-mark">S</span><span>Sales Hub</span><span class="brand-tag">AI-READY · v1</span></a>
+    <a href="../index.html" class="brand"><span class="brand-mark">S</span><span>Sales Hub</span><span class="brand-tag">AI-READY · v1.1</span></a>
     <div class="filters"><a href="../index.html" class="btn" style="padding:7px 14px; font-size:11px;">← All tiles</a></div>
   </div>
 </header>
@@ -22,7 +22,8 @@
   <nav class="side-nav">
     <div class="side-nav-label">On this page</div>
     <ul>
-      <li><a href="#coming-soon">Coming Soon</a></li>
+      <li><a href="#master-prompt">00 · Master Prompt</a></li>
+      <li><a href="#coming-soon">Full Playbook (coming soon)</a></li>
     </ul>
   </nav>
 
@@ -32,22 +33,50 @@
       <h1 class="page-title">Prompt Engineering</h1>
       <p class="page-promise">The rep who writes better prompts gets better output in half the time. Master the 5 structures every sales prompt needs.</p>
       <div class="page-tags">
-        <span class="tag tag-accent">For: SDR · AE · AM · CSM</span>
-        <span class="tag">Verticals: all corporate</span>
+        <span class="tag tag-accent">For: SC · SSM · AM</span>
+        <span class="tag">Verticals: PBT · EECT</span>
         <span class="tag">Updated: coming soon</span>
       </div>
     </header>
 
+    <section class="module master-prompt" id="master-prompt">
+      <div class="module-head"><span class="module-num">00</span><h2>Master Prompt — your daily starting point</h2></div>
+      <div class="master-prompt-meta">
+        <span class="persona-chip">SC</span>
+        <span class="master-prompt-label">Primary persona · paste into Claude or ChatGPT · fill {{placeholders}} before sending</span>
+      </div>
+      <div class="prompt-body">You are a Solution Consultant at a corporate publisher who needs to write AI prompts that help sales reps do their jobs faster — for discovery, objection handling, account research, or proposal writing.
+
+Use case: {{use_case}} (e.g., "write a discovery brief from a LinkedIn profile and 10-Q")
+Persona who will use the prompt: {{persona}} (AM / CSM / SC / SSM)
+AI tool available: {{ai_tool}} (Claude, ChatGPT, or "any")
+One thing previous prompts got wrong: {{prompt_failure}} (e.g., "too generic", "hallucinated company data", "too long to read")
+Output the prompt must produce: {{desired_output}} (e.g., "3 killer discovery questions tailored to the buyer")
+
+Task: Write a production-ready sales prompt for this use case.
+
+Output format:
+**Prompt** — the full, ready-to-paste prompt with {{placeholder}} variables clearly labeled; no filler instructions; opens with a role declaration
+**Why this structure works** — two sentences on what makes this prompt effective for sales (not generic prompt-craft theory)
+**The variable that matters most** — the {{placeholder}} that, if filled in carelessly, kills the output quality
+**Common misuse** — one way reps will misuse this prompt and how to prevent it
+**Iteration note** — one tweak to make the output longer, shorter, or more specific if needed
+
+Two-line cap per explanatory bullet. The prompt itself should be self-contained. No fluff.
+If the use case is vague or the desired output is unclear, write NEEDS HUMAN INPUT before writing the prompt.</div>
+      <button class="prompt-copy master-prompt-copy">📋 Copy Master Prompt</button>
+    </section>
+
     <section class="module stub-module" id="coming-soon">
       <div class="stub-icon">🔧</div>
-      <div class="stub-title">This tile is being built</div>
-      <div class="stub-body">Full playbook, prompt library, talk tracks, tools, KPIs, and coaching clips are coming. Check back soon.</div>
+      <div class="stub-title">Full playbook coming soon</div>
+      <div class="stub-body">Talk tracks, prompt library, tools, KPIs, and coaching clips are in production. Check back soon.</div>
       <a href="../index.html" class="btn" style="margin-top:24px; display:inline-block;">← Back to all tiles</a>
     </section>
   </article>
 </main>
 
-<footer class="footer">Sales Hub · Corporate Publishing · Built for reps, by reps · v1 · 2026</footer>
+<footer class="footer">Sales Hub · Corporate Publishing · Built for reps, by reps · v1.1 · 2026</footer>
 <script src="../js/main.js"></script>
 </body>
 </html>

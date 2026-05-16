@@ -13,7 +13,7 @@
 
 <header class="topbar">
   <div class="topbar-inner">
-    <a href="../index.html" class="brand"><span class="brand-mark">S</span><span>Sales Hub</span><span class="brand-tag">AI-READY · v1</span></a>
+    <a href="../index.html" class="brand"><span class="brand-mark">S</span><span>Sales Hub</span><span class="brand-tag">AI-READY · v1.1</span></a>
     <div class="filters"><a href="../index.html" class="btn" style="padding:7px 14px; font-size:11px;">← All tiles</a></div>
   </div>
 </header>
@@ -22,32 +22,63 @@
   <nav class="side-nav">
     <div class="side-nav-label">On this page</div>
     <ul>
-      <li><a href="#coming-soon">Coming Soon</a></li>
+      <li><a href="#master-prompt">00 · Master Prompt</a></li>
+      <li><a href="#coming-soon">Full Playbook (coming soon)</a></li>
     </ul>
   </nav>
 
   <article>
     <header class="page-header">
-      <div class="crumbs"><a href="../index.html">Sales Hub</a> / Zone 4 · Enterprise Complexity / <span style="color:var(--zone-color)">Multi-Stakeholder Mapping</span></div>
+      <div class="crumbs"><a href="../index.html">Sales Hub</a> / Zone 4 · Enterprise Navigation / <span style="color:var(--zone-color)">Multi-Stakeholder Mapping</span></div>
       <h1 class="page-title">Multi-Stakeholder Mapping</h1>
       <p class="page-promise">A deal with one champion is a deal with one point of failure. Map every buyer, blocker, and influencer before they map you out of the deal.</p>
       <div class="page-tags">
-        <span class="tag tag-accent">For: AE · AM</span>
-        <span class="tag">Verticals: all corporate</span>
+        <span class="tag tag-accent">For: SSM · AM</span>
+        <span class="tag">Verticals: PBT · EECT</span>
         <span class="tag">Updated: coming soon</span>
       </div>
     </header>
 
+    <section class="module master-prompt" id="master-prompt">
+      <div class="module-head"><span class="module-num">00</span><h2>Master Prompt — your daily starting point</h2></div>
+      <div class="master-prompt-meta">
+        <span class="persona-chip">AM</span>
+        <span class="master-prompt-label">Primary persona · paste into Claude or ChatGPT · fill {{placeholders}} before sending</span>
+      </div>
+      <div class="prompt-body">You are an Account Manager at a corporate publisher managing a complex enterprise deal with 8–12 decision-makers across multiple functions and budget lines.
+
+Account: {{account_name}}
+Known stakeholders: {{known_stakeholders}} (name · title · function · stance: Champion / Neutral / Skeptic / Unknown)
+Economic buyer: {{economic_buyer}} (name · title, or "not yet identified")
+Deal ACV: {{deal_acv}}
+Stage: {{deal_stage}}
+Primary blocker or political risk: {{political_risk}} (e.g., "IT security approval pending", "CFO is skeptical")
+
+Task: Produce a stakeholder map and engagement plan for the next 30 days.
+
+Output format:
+**Power map** — who controls the budget, who controls the timeline, who controls technical approval; one line each
+**Champion assessment** — is our current champion strong enough to win internally? Gap analysis in two sentences
+**Neutral-to-champion play** — the one neutral stakeholder worth converting and the specific move to do it
+**Skeptic containment** — how to keep the skeptic from killing the deal without burning them
+**The ghost** — the stakeholder we haven't met yet who could veto; how to get in front of them
+**30-day engagement plan** — three actions, three owners, three deadlines
+
+Two-line cap per bullet. Political honesty required — no wishful thinking about champion strength. No fluff.
+If a stakeholder's stance is unknown, write NEEDS HUMAN INPUT — never assume alignment.</div>
+      <button class="prompt-copy master-prompt-copy">📋 Copy Master Prompt</button>
+    </section>
+
     <section class="module stub-module" id="coming-soon">
       <div class="stub-icon">🔧</div>
-      <div class="stub-title">This tile is being built</div>
-      <div class="stub-body">Full playbook, prompt library, talk tracks, tools, KPIs, and coaching clips are coming. Check back soon.</div>
+      <div class="stub-title">Full playbook coming soon</div>
+      <div class="stub-body">Talk tracks, prompt library, tools, KPIs, and coaching clips are in production. Check back soon.</div>
       <a href="../index.html" class="btn" style="margin-top:24px; display:inline-block;">← Back to all tiles</a>
     </section>
   </article>
 </main>
 
-<footer class="footer">Sales Hub · Corporate Publishing · Built for reps, by reps · v1 · 2026</footer>
+<footer class="footer">Sales Hub · Corporate Publishing · Built for reps, by reps · v1.1 · 2026</footer>
 <script src="../js/main.js"></script>
 </body>
 </html>

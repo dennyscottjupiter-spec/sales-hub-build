@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Negotiation & Closing · Sales Hub</title>
+<title>Negotiation &amp; Closing · Sales Hub</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../css/styles.css" />
@@ -13,7 +13,7 @@
 
 <header class="topbar">
   <div class="topbar-inner">
-    <a href="../index.html" class="brand"><span class="brand-mark">S</span><span>Sales Hub</span><span class="brand-tag">AI-READY · v1</span></a>
+    <a href="../index.html" class="brand"><span class="brand-mark">S</span><span>Sales Hub</span><span class="brand-tag">AI-READY · v1.1</span></a>
     <div class="filters"><a href="../index.html" class="btn" style="padding:7px 14px; font-size:11px;">← All tiles</a></div>
   </div>
 </header>
@@ -22,32 +22,63 @@
   <nav class="side-nav">
     <div class="side-nav-label">On this page</div>
     <ul>
-      <li><a href="#coming-soon">Coming Soon</a></li>
+      <li><a href="#master-prompt">00 · Master Prompt</a></li>
+      <li><a href="#coming-soon">Full Playbook (coming soon)</a></li>
     </ul>
   </nav>
 
   <article>
     <header class="page-header">
-      <div class="crumbs"><a href="../index.html">Sales Hub</a> / Zone 1 · Deal Execution / <span style="color:var(--zone-color)">Negotiation & Closing</span></div>
-      <h1 class="page-title">Negotiation & Closing</h1>
+      <div class="crumbs"><a href="../index.html">Sales Hub</a> / Zone 1 · Deal Execution / <span style="color:var(--zone-color)">Negotiation &amp; Closing</span></div>
+      <h1 class="page-title">Negotiation &amp; Closing</h1>
       <p class="page-promise">Close on value, not discount. A framework for final-stage negotiations that protects margin and gets ink on paper faster.</p>
       <div class="page-tags">
-        <span class="tag tag-accent">For: AE · AM</span>
-        <span class="tag">Verticals: all corporate</span>
+        <span class="tag tag-accent">For: SSM · AM</span>
+        <span class="tag">Verticals: PBT · EECT</span>
         <span class="tag">Updated: coming soon</span>
       </div>
     </header>
 
+    <section class="module master-prompt" id="master-prompt">
+      <div class="module-head"><span class="module-num">00</span><h2>Master Prompt — your daily starting point</h2></div>
+      <div class="master-prompt-meta">
+        <span class="persona-chip">SSM</span>
+        <span class="master-prompt-label">Primary persona · paste into Claude or ChatGPT · fill {{placeholders}} before sending</span>
+      </div>
+      <div class="prompt-body">You are a Solution Sales Manager at a corporate publisher in final-stage negotiations with procurement on a deal where an AI-native rival has undercut your price.
+
+Account: {{account_name}}
+Key buyer: {{key_buyer}} ({{key_buyer_title}})
+Our proposed TCV: {{our_tcv}}
+Competing offer: {{rival_name}} at {{rival_tcv}} (or "price unknown")
+Procurement's stated ask: {{procurement_ask}} (e.g., "20% discount or we go with the alternative")
+Our strongest differentiator in this account: {{differentiator}}
+
+Task: Build a negotiation playbook for the final meeting that protects margin without killing the deal.
+
+Output format:
+**What procurement actually wants** — the real driver behind their ask (budget optics, approval threshold, risk cover)
+**Anchor hold** — the business case for our price in one paragraph they can email to their CFO
+**Concession ladder** — three possible concessions ordered from least to most expensive; never lead with price
+**The trade ask** — what we want in exchange for any concession (scope, term length, reference, expansion commitment)
+**Walk-away signal** — the one phrase from procurement that means the deal is lost and we stop negotiating
+**Closing line** — the sentence that moves the call to signatures without ultimatums
+
+Two-line cap per bullet. No filler. No fluff.
+If competitor pricing is unknown, write NEEDS HUMAN INPUT for those fields.</div>
+      <button class="prompt-copy master-prompt-copy">📋 Copy Master Prompt</button>
+    </section>
+
     <section class="module stub-module" id="coming-soon">
       <div class="stub-icon">🔧</div>
-      <div class="stub-title">This tile is being built</div>
-      <div class="stub-body">Full playbook, prompt library, talk tracks, tools, KPIs, and coaching clips are coming. Check back soon.</div>
+      <div class="stub-title">Full playbook coming soon</div>
+      <div class="stub-body">Talk tracks, prompt library, tools, KPIs, and coaching clips are in production. Check back soon.</div>
       <a href="../index.html" class="btn" style="margin-top:24px; display:inline-block;">← Back to all tiles</a>
     </section>
   </article>
 </main>
 
-<footer class="footer">Sales Hub · Corporate Publishing · Built for reps, by reps · v1 · 2026</footer>
+<footer class="footer">Sales Hub · Corporate Publishing · Built for reps, by reps · v1.1 · 2026</footer>
 <script src="../js/main.js"></script>
 </body>
 </html>

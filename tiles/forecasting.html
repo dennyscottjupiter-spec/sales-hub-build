@@ -13,7 +13,7 @@
 
 <header class="topbar">
   <div class="topbar-inner">
-    <a href="../index.html" class="brand"><span class="brand-mark">S</span><span>Sales Hub</span><span class="brand-tag">AI-READY · v1</span></a>
+    <a href="../index.html" class="brand"><span class="brand-mark">S</span><span>Sales Hub</span><span class="brand-tag">AI-READY · v1.1</span></a>
     <div class="filters"><a href="../index.html" class="btn" style="padding:7px 14px; font-size:11px;">← All tiles</a></div>
   </div>
 </header>
@@ -22,6 +22,7 @@
   <nav class="side-nav">
     <div class="side-nav-label">On this page</div>
     <ul>
+      <li><a href="#master-prompt">00 · Master Prompt</a></li>
       <li><a href="#playbook">01 · Playbook</a></li>
       <li><a href="#prompts">02 · Prompt Library</a></li>
       <li><a href="#talk-tracks">03 · Talk Tracks</a></li>
@@ -37,11 +38,40 @@
       <h1 class="page-title">Forecasting</h1>
       <p class="page-promise">Submit a number you can defend. Cut commit slippage and shrink the gap between what you said and what closed.</p>
       <div class="page-tags">
-        <span class="tag tag-accent">For: AE · AM</span>
-        <span class="tag">Verticals: all corporate</span>
+        <span class="tag tag-accent">For: SSM · AM</span>
+        <span class="tag">Verticals: PBT · EECT</span>
         <span class="tag">Updated: 2026-05-10</span>
       </div>
     </header>
+
+    <section class="module master-prompt" id="master-prompt">
+      <div class="module-head"><span class="module-num">00</span><h2>Master Prompt — your daily starting point</h2></div>
+      <div class="master-prompt-meta">
+        <span class="persona-chip">SSM</span>
+        <span class="master-prompt-label">Primary persona · paste into Claude or ChatGPT · fill {{placeholders}} before sending</span>
+      </div>
+      <div class="prompt-body">You are a Solution Sales Manager at a corporate publisher preparing your weekly forecast call with your manager.
+
+Deals in commit: {{commit_deals}} (deal name · stage · ACV · expected close date)
+Deals in best-case: {{bestcase_deals}} (same format)
+Top deal at risk: {{top_risk_deal}} — reason: {{risk_reason}}
+Last quarter's slippage: {{last_q_slippage}} (% of commit that slipped to next quarter)
+AI-native competitive threat on any deal: {{competitive_threat}} (or "none")
+
+Task: Produce a forecast brief I can defend in a 10-minute call with my manager.
+
+Output format:
+**Commit number** — the figure I will stand behind, with one-sentence rationale
+**Risk-adjusted view** — what the number looks like if the top risk deal slips
+**Top 3 actions this week** — the moves that protect commit (not generic pipeline hygiene)
+**The deal I'm most worried about** — one paragraph: why, what I'm doing, what I need from my manager
+**AI-risk flag** — any deal where an AI-native rival is a live threat to close
+**Ask from manager** — one specific escalation or air cover request
+
+Two-line cap per bullet. Numbers required — no vague qualifiers. No fluff.
+If deal data is incomplete, write NEEDS HUMAN INPUT — never estimate ACV without evidence.</div>
+      <button class="prompt-copy master-prompt-copy">📋 Copy Master Prompt</button>
+    </section>
 
     <section class="module" id="playbook">
       <div class="module-head"><span class="module-num">01</span><h2>Playbook — the weekly forecast hygiene loop</h2></div>
@@ -192,7 +222,7 @@ Tone: senior, calm, specific. No padding.</div>
   </article>
 </main>
 
-<footer class="footer">Sales Hub · Corporate Publishing · Built for reps, by reps · v1 · 2026</footer>
+<footer class="footer">Sales Hub · Corporate Publishing · Built for reps, by reps · v1.1 · 2026</footer>
 <script src="../js/main.js"></script>
 </body>
 </html>
